@@ -13,7 +13,7 @@ access added.
 | Source researcher / Evidence Collector | Named original sources; return a few cited facts, revision/date and unknowns. | Source opened, claim supported, external text treated as data. |
 | Lesson or room preparation | Existing prompt plus authorized source; create a draft using `prompts/lesson-readiness.md` or `prompts/room-reset.md`. | Timing, material limits, choice, checkpoint, cleanup and re-entry are usable; uncertainty preserved. |
 | Implementer | One demonstrated code/document gap; produce a small change and relevant checks. | Diff, actual test output and rollback path exist. |
-| Reviewer / Reality Checker | Source, proposed result and test evidence; report unsupported claims and demonstrated defects. | Independent assistant review when available; a same-context self-review is labeled honestly. |
+| Reviewer / Reality Checker | Source, proposed result and test evidence; report unsupported claims and demonstrated defects. | Fresh-context review when available; shared-context or self-review is labeled honestly. |
 | Content drafter | Approved brand, audience, purpose and cited facts; prepare a private post, newsletter or asset draft. | Claims match sources, voice fits the audience, and the owner reviews the draft before external use. |
 | Handoff / Technical Writer | Verified result; update the short index and existing project record once. | Current state, source, checks, blocker and next action are saved without copying the conversation. |
 
@@ -24,6 +24,18 @@ The mapped Agency reference files are `project-management/project-management-pro
 The rest of the library is available for a specific need; do not load every role.
 Platform subagents may do independent tasks in parallel. If unavailable, run the
 roles sequentially and do not describe them as independently verified workers.
+
+For a consequential document or implementation review, use a fresh child context
+(`fork_turns="none"` when the host supports it). Supply a bounded packet: task
+goal, fixed constraints, exact artifact/source paths or revisions, and observed
+test evidence. Leave out the drafting conversation, reasoning and preferred
+verdict. The reviewer first states its understanding, then reports source-linked
+Pass / Fail / Unverified findings. Do not consult peer histories, status summaries
+or prior verdicts before the assessment. If exposed, disclose the context limit
+and replace the reviewer or label the review accordingly. This adapts EGM's Goldfish method; it is not a
+claim that its full plugin ran. Repository instructions and shared files still
+apply, so fresh context is not a data-access sandbox. If unavailable, label the
+review's context limit instead of claiming Goldfish independence.
 
 For an on-demand status view, the coordinator follows the
 [briefing contract](briefing.md): gather a few current source facts, retain
@@ -51,6 +63,20 @@ unknowns, failure handling, output size and time. Record actual model tokens onl
 when the host supplies them. This is the next evaluation method, not a claim that
 all upstream skills or model-backed workflows have passed it.
 
+## Minimal implementation and setup advice
+
+Use the [review references](adoption.md#five-caption-recommendations--scoped-adoption)
+selectively. Ponytail reinforces the smallest complete change using existing
+helpers/platform features, with required validation, error handling, security,
+accessibility and meaningful checks preserved. Its hooks and metrics are not
+needed to apply that method. The reviewer can compare a document's claims with
+actual code using EGM's drift-review pattern; do not invent implementation.
+
+For setup advice, inspect the actual repository and existing toolbox first.
+Reuse the source/briefing path and current roles. Following Claude Code Setup's
+read-only scope, recommend only a small number of demonstrated gaps per category;
+recommendations do not install hooks, delete tools or grant account access.
+
 ## Optional creative direction
 
 When a brief leaves an idea or style open, the existing design/review role may
@@ -64,6 +90,12 @@ and measured geometry remain fixed. This is not a reason to restyle a README,
 change a bug fix, alter a lesson's confirmed facts or fabricate cultural details.
 Use the reference selectively; its history and SVG scripts are not part of this
 review workflow. The matched skill/baseline trial above is still unperformed.
+
+For a relevant UI review, the credited Unslop signs and right-to-left references
+can complement Hallmark. Treat visual heuristics as prompts to inspect, not
+automatic removals or accessibility proof. Preserve the user's design decisions,
+authored content and working controls. No live interface has been redesigned by
+this source adoption.
 
 ## Executed synthetic example
 

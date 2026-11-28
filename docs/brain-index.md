@@ -11,10 +11,10 @@ Check the actual branch and live pull-request state before acting on a snapshot.
   Now / Next / Blocked / Sources, with status, dates and citations. It performs
   no account lookup or source write and fails rather than truncating evidence.
 - Ruflo 3.80.9 is pinned, and Hallmark is installed as a local Codex
-  skill. The local toolbox has 15 registered entries, including Hermes v0.23.4
+  skill. The local toolbox has 17 registered entries, including Hermes v0.23.4
   with a restricted inspection launcher. Hermes model inference is unconfigured;
   package presence is separate from tested capabilities.
-- [References](adoption.md): seven Anthropic checkouts; optional anti-algorithm ideation.
+- [References](adoption.md) support selective design, setup and fresh-context review.
 - [Adoption evidence](adoption.md) records tested capabilities. Memory engines
   use separate public-test stores; private operations stay outside these caches.
 - The first real source workflow is complete: official NGA Monet PDF preserved,

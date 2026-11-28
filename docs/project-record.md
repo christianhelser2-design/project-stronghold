@@ -443,3 +443,45 @@ All 102 unit tests and public-data validation passed. Independent review and
 publication/snapshot receipts accompany this source boundary. Next: consult the
 reference for a named creative brief, then independently compare the result
 with its actual constraints before promoting a runtime or changing a live asset.
+
+## Scoped caption-tool adoption — 2026-11-27 America/Detroit
+
+The @abdulawal.personal reel DgSGdy8MLFk supplied five names in its caption,
+without repository URLs. The transcript returned 404/not_found; caption claims
+are not treated as verified speech or independent performance evidence. Primary
+source identities, pins, licenses and attribution limits are in the adoption
+record. Its advertising count and blanket savings/free-access claims were not
+adopted as project facts.
+
+Installed Agent Reach core 1.6.1 from its correct security-fixed GitHub commit
+`8d9ecc1f5521fe7d223cde782aaa4005695e2671`, with an isolated environment,
+dependency lock, 50 installed core-source comparisons and preserved source.
+The inspection adapter permits only status, genuine help and genuine version;
+13 unsupported/mutation cases are rejected. Import-time config lookup is routed
+to an absent tool-private path with HOME unchanged. Five local verification
+groups and the parent-launcher integration passed. Platform setup, doctor,
+channels, cookies, login and authenticated research remain unperformed.
+
+Preserved complete EGM/Ponytail source trees as one status-only review collection,
+including EGM's 17 tracked agent/resource files. A credited CC BY 4.0 Unslop
+companion sits beside Hallmark; original source is unmodified. Claude Code Setup
+was already present in the Anthropic reference collection. Added selective
+minimal-change, actual-codebase setup and UI review guidance to existing roles;
+no full marketplace/plugin, hook, metrics ledger, webhook or new provider ran.
+There are now 17 registered entries; status remains a file-presence check.
+
+Adopted EGM's fresh-context method through host delegation and a bounded source/
+artifact packet. An initial reviewer saw peer-status material and disclosed that
+limit; a replacement reviewer received no parent conversation or peer verdicts.
+The fresh review passed with no open blocker, after correcting a stale inventory
+sentence and the import-time config metadata lookup. Reviewers inspected source
+and execution receipts without rerunning upstream code. This was a method pilot,
+not full EGM plugin execution, an access-control sandbox or a savings benchmark.
+
+All 102 unit tests and public-data validation passed. Launcher tests now cover
+both manual inspection entries and all three reference collections. Classroom
+profiles, validator and the 14-document recall allowlist are unchanged; the
+short index is 2,464 characters. No private school input was imported. Snapshot,
+review-scope and publication receipts retain actual checks and UTC provenance.
+Next: use a named approved task to evaluate a broader capability; retain current
+source/voice/accessibility/geometry constraints and measure costs before expansion.

@@ -417,3 +417,29 @@ upstream repositories and raw source evidence are not bulk-indexed. Independent
 review, public-source snapshot refresh and live PR checks are recorded in the
 publication receipt after this source boundary. Next: select one relevant skill,
 run the matched invented-task trial and retain facts, citations and unknowns.
+
+## Optional ideation reference — 2026-11-27 America/Detroit
+
+Reviewed the public @practicalyai reel DgQ6NLcRYFn through its caption and spoken
+provider transcript. It names an "anti algorithm" skill but supplies no author,
+repository or setup steps. Transcript type was unspecified and timings exceed
+reported duration slightly; the raw source and provider metadata stay local.
+
+Independently verified the MIT project `mankidev/antialgorithm` at
+`dd4c56ae82b16c7524fbdcb825400a3a8308f21f`, preserving its license and clean
+detached source beside Hallmark. Its attribution to the reel remains unconfirmed.
+Ten source/license hashes passed checks. No upstream script, plugin, history,
+renderer, dependency or provider was run or installed. Its history/SVG side
+effects are documented, not runtime-tested. Launcher entries remain at 15.
+
+The existing design/review role gains an optional context-specific ideation
+reference with standing voice, factual, accessibility, format and geometry
+constraints preserved. It does not change current teaching, activate another
+agent or establish a creativity/token-saving result. The matched effectiveness
+trial remains a future task. Source trees and transcripts remain outside the
+unchanged 14-document recall allowlist; the short index is 2,468 characters.
+
+All 102 unit tests and public-data validation passed. Independent review and
+publication/snapshot receipts accompany this source boundary. Next: consult the
+reference for a named creative brief, then independently compare the result
+with its actual constraints before promoting a runtime or changing a live asset.

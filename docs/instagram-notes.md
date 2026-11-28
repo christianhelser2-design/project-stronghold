@@ -48,3 +48,20 @@ before promotion. The Quickstarts wiki acknowledges concurrent shared-page loss;
 its writer design and its benchmark savings are not Stronghold outcomes.
 The next useful trial is one selected skill on an invented task with independently
 checked evidence; cloning its source does not establish effectiveness.
+
+## Anti-algorithm ideation — source review
+
+The [@practicalyai reel](https://www.instagram.com/reel/DgQ6NLcRYFn/) recommends
+a skill pronounced "anti algorithm" for less generic brainstorming and design.
+Its caption and spoken transcript supply no repository, author or setup steps.
+The provider returned 13 English-text segments without transcript-kind or speaker
+metadata; the last timestamp exceeds the reported duration, so times are approximate.
+No media download, account login or comment/message was used.
+
+The independently identified [MIT candidate](https://github.com/mankidev/antialgorithm/tree/dd4c56ae82b16c7524fbdcb825400a3a8308f21f)
+is preserved locally as an optional source reference beside Hallmark. Its exact
+connection to the reel remains unconfirmed. Source inspection supports selective
+use of context-specific alternatives while preserving the user's existing rules;
+it does not prove improved creativity or reduced tokens. The source's history
+and SVG-writing scripts were not run. The existing agent workflow records the
+limited method; no new runtime, role library or memory store was activated.

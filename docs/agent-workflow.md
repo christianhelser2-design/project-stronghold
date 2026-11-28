@@ -51,6 +51,20 @@ unknowns, failure handling, output size and time. Record actual model tokens onl
 when the host supplies them. This is the next evaluation method, not a claim that
 all upstream skills or model-backed workflows have passed it.
 
+## Optional creative direction
+
+When a brief leaves an idea or style open, the existing design/review role may
+consult the [anti-algorithm reference](adoption.md#optional-anti-algorithm-ideation-reference).
+Identify the predictable choice and consider alternatives grounded in the
+actual audience, purpose and constraints. Reject opposite cliches and novelty
+without a reason. Select a usable direction and retain its evidence and unknowns.
+
+User choices, established voice, factual sources, accessibility, required formats
+and measured geometry remain fixed. This is not a reason to restyle a README,
+change a bug fix, alter a lesson's confirmed facts or fabricate cultural details.
+Use the reference selectively; its history and SVG scripts are not part of this
+review workflow. The matched skill/baseline trial above is still unperformed.
+
 ## Executed synthetic example
 
 [The saved lesson-readiness draft](../examples/lesson-readiness.draft.md) uses the

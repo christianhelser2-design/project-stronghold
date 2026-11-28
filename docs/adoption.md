@@ -31,6 +31,13 @@ accepted actions are exactly `--status`, `--version` and `--help`; the local
 wrapper checks its source pin and lock before the genuine version command.
 Chat, model setup, imports, gateways and scheduled jobs are outside this route.
 
+Agent Reach uses the same three inspection actions. Its pinned adapter invokes
+the genuine version function without the normal config/proxy/state startup;
+import-time configuration lookup is redirected to an absent tool-private path,
+with HOME unchanged. Help is the genuine CLI help. Platform setup, doctor,
+channels, login, browser and mutation commands are not exposed. This is an inspection adapter, not an
+operating-system sandbox or a verified authenticated scraping workflow.
+
 Each tool has an `ADOPTION.md` receipt in its local directory with pinned versions,
 source/license evidence, exact setup/start commands, fixtures and limits.
 Package files, model weights, caches and local stores are not committed here.
@@ -56,6 +63,8 @@ their checks; repository checkout alone does not install them.
 | Graphiti | `graphiti-core` 0.32.1, embedded Relate 1.0.1 and reference MCP source. | Persistent graph-driver health/create/read/update/delete under native process permission. LLM-driven episode extraction and reference-MCP authentication are not established by that test. |
 | Hermes Agent | MIT [v0.23.4](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.4), commit `8fc037444731`, isolated PM-managed Python 3.14.9 and core dependency lock. | Genuine CLI version, restricted wrapper, local MemoryStore lifecycle and SQLite FTS5/session search passed on an approved public fixture, removed afterward. No local model endpoint was found; model-backed assistant execution remains unconfigured. |
 | Anthropic references | Seven pinned source checkouts, grouped as `anthropic-references`. | README/license hashes and exact commits verified locally; status-only, with execution rejected. No upstream plugin, hook, connector, notebook or managed agent was run. |
+| Agent Reach core | GitHub-source 1.6.1 at `8d9ecc1f5521fe7d223cde782aaa4005695e2671` in an isolated environment. | Restricted status, genuine version/help and denied-command checks; no platform setup, cookies, login, scraping or doctor run. The available cloud skill still prefers native connected tools. |
+| Review references | Complete pinned EGM and Ponytail source trees under `review-references`. | Source/license checks and selective method adaptation. No marketplace, default-on hooks, transcript metrics, ledger or webhook activated. |
 
 Hermes adds a potential persistent assistant path, with overlap in memory and
 coordination. This scoped adoption keeps its state separate and uses the
@@ -102,8 +111,8 @@ The manifest is version 1.0.0, but this source pin is newer than that release.
 
 Its source is preserved at `hallmark/references/antialgorithm` beneath the local
 toolbox root, with a separate receipt beside it. It is an optional companion,
-not part of upstream Hallmark or a newly activated skill. The launcher remains
-at 15 entries; no source tree or transcript was added to default recall.
+not part of upstream Hallmark or a newly activated skill. It adds no launcher
+entry; the current toolbox has 17. No source tree or transcript enters default recall.
 
 Use its project-specific alternatives and checks against replacing one cliche
 with another through the existing design/review role. Standing voice, user
@@ -115,6 +124,28 @@ No upstream script was run or dependency installed. Seed/move history defaults
 to a shared local state file; even a read can migrate old history. SVG helpers
 write outputs/previews and need additional rendering packages. Those runtime
 paths remain untested and outside this source-only adoption.
+
+## Five caption recommendations — scoped adoption
+
+The [@abdulawal.personal reel](https://www.instagram.com/reel/DgSGdy8MLFk/)
+caption advertises 25 plugins but names five. The transcript provider returned
+404, so these are caption claims, not verified speech. No owner/repository URLs
+were supplied; candidate attribution remains qualified below.
+
+| Caption name and verified source | Stronghold use and limits |
+| --- | --- |
+| Ponytail: [Dietrich Gebert's MIT project](https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10), manifest 5.3.3 | Matching candidate, reel attribution unconfirmed. Reuse smallest-complete-change and review guidance. Its reported 53% less code and 45% fewer output tokens are different benchmark measures, not Stronghold savings or a universal accuracy guarantee. Full hooks/band and local metrics remain inactive. |
+| Unslop: [Damir Sokolovsky's UI reference](https://github.com/heydamir/unslop/tree/620163eedb3529d9cd23a3994ed8d287d06f760d), [CC BY 4.0](https://github.com/heydamir/unslop/blob/620163eedb3529d9cd23a3994ed8d287d06f760d/LICENSE) | Matching UI candidate, reel attribution unconfirmed. Credited source-only companion beside Hallmark; inspect `references/signs.md` and `rtl.md` only for a relevant interface. No redesign, capture/story script or image generation was run. This selective workflow adaptation preserves existing brand, content and accessibility; no upstream source was modified. |
+| Google's [Elephant-Goldfish Model](https://github.com/google/elephant-goldfish-model/tree/46933754e63c0424daa9c270d7e0734245d79560), Apache-2.0, 0.1.1 | Google-authored design/review workflow, verified by its [announcement](https://opensource.googleblog.com/2026/10/introducing-elephant-goldfish-model-plugin.html). Not a neural memory model or an officially supported Google product. Preserve the complete `agents/`, `resources/` and skill tree; adapt fresh-context review using existing host delegation. Cloud plugin execution is not established. |
+| [Agent Reach](https://github.com/Panniantong/Agent-Reach/tree/8d9ecc1f5521fe7d223cde782aaa4005695e2671), MIT, 1.6.1 | Independently verified canonical project; caption-to-repository attribution unconfirmed. Install from this security-fixed GitHub pin, not the unrelated PyPI package with the same name. Only restricted inspection is enabled. Free access to gated platforms is not established and does not authorize cookie import or account access. |
+| [Claude Code Setup](https://github.com/anthropics/claude-plugins-official/tree/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/claude-code-setup), Apache-2.0, 1.0.0 | Official Anthropic source already in the seven-repository collection. It is a read-only recommendation skill, not an automatic installer/remover. Reuse its actual-codebase and limited-recommendation checklist in the existing review role; no duplicate runtime is added. |
+
+EGM and Ponytail live in the status-only review collection. Unslop's original
+author, source and license remain with its unmodified Hallmark companion source
+and local receipt. Canonical memory remains Markdown plus the existing scoped
+QMD index. No new model provider, memory store, browser connection, account or
+schedule is required for these adaptations. Fresh review can add model calls;
+effectiveness and token savings require their own comparison.
 
 ## Useful paths forward
 

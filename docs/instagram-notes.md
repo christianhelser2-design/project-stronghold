@@ -65,3 +65,21 @@ use of context-specific alternatives while preserving the user's existing rules;
 it does not prove improved creativity or reduced tokens. The source's history
 and SVG-writing scripts were not run. The existing agent workflow records the
 limited method; no new runtime, role library or memory store was activated.
+
+## Five named tools in a caption
+
+The [@abdulawal.personal reel](https://www.instagram.com/reel/DgSGdy8MLFk/)
+caption names Ponytail, Unslop, Google's Elephant Goldfish Model, Agent Reach and
+Claude Code Setup while advertising 25 plugins. It provides no repository URLs.
+The transcript request returned 404/not_found; speech and its timing remain
+unverified, and caption claims are not independent performance evidence. No comment, message,
+login or media download was used to obtain the list.
+
+The [scoped adoption](adoption.md#five-caption-recommendations--scoped-adoption)
+separates caption claims, verified primary sources and Stronghold's actual use.
+The selected Ponytail/Unslop projects remain independently matched candidates.
+Google's primary announcement verifies EGM's workflow identity; it does not make
+it a new memory model or a supported Google product. Agent Reach is installed
+from its correct GitHub source with restricted inspection, while the official
+Claude Code Setup reference was already present. Free gated scraping and blanket
+50%-plus savings without accuracy loss are not adopted as Stronghold facts.

@@ -14,7 +14,7 @@ Check the actual branch and live pull-request state before acting on a snapshot.
   skill. The local toolbox has 15 registered entries, including Hermes v0.23.4
   with a restricted inspection launcher. Hermes model inference is unconfigured;
   package presence is separate from tested capabilities.
-- [Anthropic references](adoption.md): seven pinned repositories, read on demand.
+- [References](adoption.md): seven Anthropic checkouts; optional anti-algorithm ideation.
 - [Adoption evidence](adoption.md) records tested capabilities. Memory engines
   use separate public-test stores; private operations stay outside these caches.
 - The first real source workflow is complete: official NGA Monet PDF preserved,

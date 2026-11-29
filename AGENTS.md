@@ -20,6 +20,11 @@
 - Use `docs/agent-workflow.md` to select only the roles needed for a task.
   Use `python3 scripts/toolbox.py status` for local tool presence; installed
   packages and role files are not proof a runtime or classroom workflow works.
+- Before adding or updating a third-party skill, follow the SkillSpector intake
+  in `docs/adoption.md`. Require a complete passing check of the exact candidate
+  bytes and separate review of any plugin hooks, commands or tool servers.
+  A missing scanner or failed/incomplete/caution result stops promotion; do not
+  bypass the check or describe this workflow as a universal installation hook.
 - For a task that adds sourced knowledge, follow the source workflow in
   `docs/working-guide.md`: preserve, convert, retrieve, draft, independently
   review, then update memory once. Reuse verified current sources and receipts.

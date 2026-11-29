@@ -50,6 +50,28 @@ class RecallTests(unittest.TestCase):
                            f'Invented zircon-marker command\n{fence}\n')
                 self.assertIn("No matching", recall(self.root, "zircon-marker"))
 
+    def test_named_source_outranks_common_question_words(self):
+        self.write("docs/adoption.md", "# The local tools installation\n\n"
+                   "How do we recover the installation when we use the other tools?\n")
+        self.write("docs/ruflo.md", "# Ruflo development tooling\n\n"
+                   "Install the reviewed CPU package from the local cache.\n")
+        result = recall(self.root, "How do we recover the Ruflo installation?", limit=1)
+        self.assertIn("docs/ruflo.md:3", result)
+        self.assertIn("reviewed CPU package", result)
+
+    def test_named_source_beats_more_generic_keyword_matches(self):
+        self.write("docs/adoption.md", "# Adopted tools\n\n"
+                   "Installation recovery instructions for other tools.\n")
+        self.write("docs/ruflo.md", "# Ruflo development tooling\n\n"
+                   "Use the current pinned package and its local cache.\n")
+        result = recall(self.root, "Ruflo installation recovery", limit=1)
+        self.assertIn("docs/ruflo.md:3", result)
+        self.assertIn("current pinned package", result)
+
+    def test_question_words_alone_are_not_a_search(self):
+        with self.assertRaises(ValueError):
+            recall(self.root, "How do we?")
+
     def test_citation_after_code_fence_keeps_original_line_number(self):
         self.write("README.md", '# Starter\n\n```\nignored command\n```\n\n'
                    'Invented zircon-marker evidence.\n')

@@ -8,6 +8,13 @@ actual branch, working tree and live PR state. Use `python3 scripts/recall.py
 the cited passage or exact code before acting. Larger retrieval is explicit;
 the default ceiling is 4,000 characters, not a measured token count.
 
+Question words are ignored and matching source filenames/titles take precedence
+over generic keyword coverage. Ranking does not establish freshness or answer
+every paraphrase. Start with the current index's source map, then open the named
+authoritative source; dated review tables and installation receipts retain their
+original dates. A clipped excerpt or missing fenced command requires that direct
+read. Do not promote an old recommendation into current installation status.
+
 Canonical knowledge stays in these Markdown files. Recall rereads its explicit
 allowlist on every call; it never indexes runtime caches, private directories or
 whole chat transcripts. Changed/deleted current sources are reflected on the
@@ -25,6 +32,22 @@ The existing approved private workspace remains the route to operational context
 public recall cannot search it. Do not copy private sources or their links here.
 These are session-maintenance instructions, not a scheduled background process
 or a promise that an unrelated chat automatically reads the files.
+
+### Recover the minimum operating path
+
+Keep an actual versioned source archive and its SHA-256 receipt in approved durable
+storage, alongside the metadata; a link to an ephemeral workspace is insufficient.
+Restore into a new directory without copying `.git`, environments, packages,
+model caches or memory stores. Verify every restored regular file against the
+archive manifest, then run validation, the test suite and bounded recall in fresh
+Python processes. Recheck source-line citations, current facts, correction/deletion
+behavior and output budgets. Preserve the exact tested commit and Python version.
+
+The November 29 recovery drill covers the public starter's dependency-free fallback,
+not a clean operating system or a restoration of private records and every runtime.
+Restore optional tools separately from their pinned receipts, rerun their real
+checks and inspect file presence before use. A missing required scanner must block
+skill intake until restored; a prior installation receipt cannot supply it.
 
 ## On-demand toolbox and semantic retrieval
 

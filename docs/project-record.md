@@ -681,3 +681,55 @@ measured time savings, a rendered handout trial or classroom evidence.
 with current section evidence and available materials. Actual printed resources,
 physical fit and classroom outcomes require their own evidence. No recurring
 task, external message or school-system change was created.
+
+
+## Recovery and bounded recall check — 2026-11-29 UTC
+
+The user authorized closing the verified operating gaps with existing tools.
+No additional framework, model provider, memory writer or schedule was added.
+
+A clean-directory drill restored public commit `24e97e0` from a 348,160-byte
+Git source archive (SHA-256 `041d08245f74bf35981773d6273b33eb29d470d4306e540346af660ab7acac54`).
+All 38 regular files matched Git blobs and SHA-256. Dependency-free recall ran
+under Python 3.12.14 with isolated/no-site-package options; three bounded source
+probes, fresh-process repeats, all 147 tests and the extracted-copy validator
+passed. No Git metadata, environment, packages, models or private state were
+copied. The durable recovery bundle includes actual source bytes and receipts.
+This proves the minimum public fallback, not a clean OS or full toolbox restore.
+
+An actual presence check found the required SkillSpector runtime missing from
+this resumed workspace. Restoring the already-reviewed v2.13.7 source pin and
+frozen lock under Python 3.13.5 reproduced all 169 scanner files and 73 locked
+distribution versions. Genuine static benign and instruction-override fixtures
+respectively passed and were blocked; actual missing-runtime and wrong-pin
+checks failed closed. No LLM setup or candidate execution was enabled. Dated
+installation records remain distinct from current presence and runtime health.
+
+Three fixed public setup questions compared the same 14-file snapshot in separate
+fresh answer contexts. Complete packets contained 153,975 characters (full source),
+5,877 (first-pass excerpts) and 17,970 (current index, excerpts and opened original
+sections). Initial excerpts missed decisive current evidence and surfaced a
+historical pin. Independent original-source review found current recovery/QMD
+answers in the routed condition, with a derived-memory wording omission and minor
+citation precision limits preserved in the actual answers. The routed packet was
+88.3% smaller in characters than the deliberately broad experimental condition.
+That is not a token, billing, autonomous tool-call or preparation-time saving.
+Local retrieval timings include subprocess startup and exclude model response.
+Actual tokens/billing, classroom outcomes and memory-engine comparisons were
+not measured; the routed follow-up was selected after seeing initial omissions.
+
+The observed named-topic failure led to three failing synthetic regression tests.
+Recall now ignores English question words and prioritizes matching source filenames
+and titles ahead of generic term coverage. It still reads the exact 14-file
+allowlist and preserves budgets, line citations, fence exclusions and symlink
+boundaries. A rerun selected the Ruflo source more directly; other natural queries
+still need the current source map and original-source reads. No new model-answer
+trial is claimed for that code change. The working guide records this limit and
+the tested recovery route. All 150 local tests and starter validation passed
+before this documentation update; final staged verification is required before
+publication.
+
+Next: retain the reviewed release archive and receipts, refresh derived retrieval
+after final source edits, and use the complete source-routing method on the next
+authorized task. Record only actually exposed usage metrics; do not invent model
+token savings or teacher observations.

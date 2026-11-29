@@ -199,6 +199,27 @@ Retest after changes; old passes cannot clear a new revision. Preserve existing
 release permissions and reversible versions. Refer district policy and legal
 judgments to their authorized owner rather than fabricating approval.
 
+### Privacy and security checks for web app releases
+
+Use these distinct checks in the existing privacy/security review for changes to
+the binder, Campus, family site, or another web app. Inspect the exact release
+candidate. Work from source, a local build and wholly fictional fixtures. Do not
+scan production sites, use real class records, or run unreviewed third-party
+attack prompts. Keep paths and sensitive findings in the approved private case.
+
+| Check ID (domain: `privacy`) | What counts as review evidence |
+| --- | --- |
+| `teacher-route-access` | Review where the server or host enforces teacher access for pages, data and downloads. With fictional roles, check that approved teacher access works and that guest and wrong-role access are denied. Hidden links or client-only visibility are not enforcement. If hosting enforcement cannot be verified, record Unverified. |
+| `family-export-private-data` | Inspect generated public pages, bundled data and downloadable files with a distinctive fictional private-note marker upstream. Confirm it appears in the intended private fixture and not in public output. Review the export allowlist and fields as well; a marker check is not a complete privacy audit. |
+| `release-secrets` | Inspect staged changes and the built bundle, including shipped source maps or config if present, for embedded credentials. Use approved local tooling and retain redacted results only. Do not print suspected values or upload private artifacts to a scanner. |
+| `release-dependencies` | Inventory the resolved dependencies and versions shipped in this candidate. Review current advisories from an authorized advisory source, without transferring private names or lockfiles to an unapproved service. If nothing ships, record a passing inventory with evidence. Unknown inventory or unavailable advisory data is Unverified. |
+
+Only mark either audience-specific row Not applicable when inspection shows
+that audience surface is absent from the scoped release. An absent or unreviewed
+artifact is not an exemption. See the [OWASP Application Security Verification
+Standard](https://asvs.owasp.org/) for the general controls; these four checks
+do not establish full compliance.
+
 ### Check a review record locally
 
 The [invented example](../examples/resource-review.synthetic.json) demonstrates
@@ -215,6 +236,10 @@ exit code 1 while any recorded check is Fail/Unverified, evidence refers to a
 different artifact or revision, the record is synthetic, applicable accessibility has no
 manual passing check, or independent review is incomplete. Invalid input returns
 2; valid input returns 0 unless that readiness flag finds a blocker.
+For a web app candidate, use both `--app-release --require-ready`. App mode
+requires the four named checks, with separate inventory evidence for secrets
+and dependencies; it does not run the checks. Non-app files retain the existing
+command and review contract.
 
 The command reads only that JSON and prints value-free status messages. It never
 opens evidence links, visits a site, runs tests listed in text, edits a resource,

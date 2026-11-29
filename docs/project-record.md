@@ -642,3 +642,14 @@ hashes, inspected scope and context limits. Final hosted checks and publication
 are established by the live PR receipt. The coordinator applies the matching
 route to the next authorized task and records actual output evidence. Physical
 printing, device acceptance and classroom results still require their own checks.
+
+## Web app release evidence
+
+The existing resource review now has an explicit web app mode. It keeps
+teacher access, family-export privacy, secrets, and dependency evidence
+separate, and rejects a generic privacy pass in place of any required row.
+The record checker remains offline and does not establish the truth of the
+evidence, change app protections, or control hosting. The starter validator
+and 150 local unit tests passed, including invented omission, classification,
+unknown state and inventory-exemption cases. Next: independent review and
+actual candidate evidence in the approved private release case.

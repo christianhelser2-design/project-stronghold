@@ -1,7 +1,7 @@
 # Stronghold development memory
 
-Verified 2026-11-28. Public context; tool receipts are dated.
-Check the branch, local tool presence and live PR before acting.
+Verified 2026-11-29 UTC. Public context; tool receipts are dated.
+Recheck branch, local presence and live PR state.
 
 ## Current facts
 
@@ -21,9 +21,9 @@ Check the branch, local tool presence and live PR before acting.
 - [Agent workflow](agent-workflow.md) routes five teacher requests through two
   prompts, with proportionate draft, resource, prompt and intake checks.
   ECC habits are selective; its original skill and plugin remain inactive.
-- The first source workflow preserved, converted and retrieved the official
-  NGA Monet PDF for an independently reviewed draft. Reuse the working guide's
-  source workflow; keep private records outside public memory/test stores.
+- The [working guide](working-guide.md) covers source preservation and the tested
+  public recovery fallback. Three retrieval trials found that the current index
+  plus original-source reads remains essential; smaller text is not token savings.
 
 ## Retrieve only what this task needs
 

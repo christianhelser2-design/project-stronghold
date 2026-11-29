@@ -22,6 +22,14 @@ understandable with words plus a simple visual/label description. Keep routes an
 teacher visibility clear; flag physical fit or access questions for on-site checking.
 Do not invent dimensions, completed installations or measured time savings.
 
+For the selected routine, include four short, usable parts:
+
+- **Teacher says:** exact plain-language words to start or guide the routine.
+- **Students do:** the visible action and any assigned job, using known supplies.
+- **Teacher checks:** what to look for to decide whether the routine worked.
+- **Restart:** a respectful cue and one action to model and practice again if
+  students are confused or the routine breaks down. Do not infer motives or needs.
+
 If this task creates a cleanup sign, label, handout or digital resource, apply the
 [resource review contract](../docs/working-guide.md#resource-review-before-release)
 to that exact version. Pair color with readable words/visual cues, check final
@@ -31,6 +39,8 @@ Use evidence-backed Pass / Fail / Unverified / Not applicable results; a digital
 check does not prove a sign was printed or a cleanup station works. A separate
 reviewer checks the finished resource when available; otherwise state the limit.
 
-Finish with what to leave alone this week and one observation to collect during the
-next class. This is a proposed trial, not a recurring automation. No purchases,
-messages, room modifications or new tracking systems are authorized by this prompt.
+Finish with what to leave alone this week and one observation to notice during the
+next class and record later when feasible. Do not require transition-time logging
+or treat missing feedback as success. This is a proposed trial, not a recurring
+automation. No purchases, messages, room modifications or new tracking systems
+are authorized by this prompt.

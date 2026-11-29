@@ -21,6 +21,33 @@ draft does not require a scanner or a full release audit. Updating this project'
 own prompt is not third-party skill intake. When adding sourced knowledge, use
 the existing source workflow and reuse verified receipts where still current.
 
+## Route the teacher's request
+
+Use these five intents within the existing roles and two prompt paths. Answer the
+requested unit of work; a small activity or routine request does not need a full
+lesson package. Carry forward the supplied source, section evidence and unknowns.
+
+| Intent | Existing route and useful result |
+| --- | --- |
+| Prepare the next lesson | [Lesson readiness](../prompts/lesson-readiness.md), full-lesson mode: each section's confirmed starting point, realistic flow, materials, choice, check, cleanup and re-entry. |
+| Choose an activity | [Lesson readiness](../prompts/lesson-readiness.md), activity-only mode: one recommendation and one same-goal fallback, with time, supplies and what to defer. |
+| Make a visual skill builder | [Lesson readiness](../prompts/lesson-readiness.md), visual-handout mode: material-accurate intermediate steps, practice and self-check; inspect the final resource through the applicable review route. |
+| Improve a classroom routine | [Room reset](../prompts/room-reset.md): short teacher words, student actions, a visible check and a respectful restart within available prep time. |
+| Draft a family message | Existing Content drafter role: one concise factual draft in the requested voice, with a clear purpose and necessary action. |
+
+For family messages, use only the supplied or verified observations and logistics.
+Keep completed work distinct from planned next steps; do not infer an individual
+student's progress from a section plan. Preserve material unknowns outside the
+draft or ask only when they block a usable message. Alternate versions are useful
+only when requested or when a distinct audience or channel needs one. Keep student
+and contact details in approved private systems. A draft is not a sent message;
+sending still requires explicit authorization and verified recipients.
+
+The five-intent organization draws on the
+[AI4Teachers carousel](https://www.instagram.com/p/DgASRyRDCU6/), whose six slides
+were reviewed November 28, 2026. These are original Stronghold adaptations of the
+categories, with the existing classroom constraints retained.
+
 | Role | Input and useful output | Finish check |
 | --- | --- | --- |
 | Coordinator | Current request, short memory index and one bounded goal; choose source and next action. | Scope, owner, dependencies and actual next action are explicit. |

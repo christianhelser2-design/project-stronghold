@@ -53,8 +53,9 @@ record actual results. Obtain specific authorization before sending messages,
 changing grades, spending money, adding sensitive integrations or scheduling work.
 Never place private records, credentials or exported school documents here.
 
-Next proposed milestone: try the lesson-readiness prompt manually with one invented
-lesson, then revise only a demonstrated problem. A real classroom pilot requires
+Initial milestone: try the lesson-readiness prompt with one invented lesson;
+that trial is recorded in the dated entries below. Use the latest dated entry
+for the current next action. A real classroom pilot requires
 verified current pacing, materials, access and teacher review in approved private
 storage. Its timing is not scheduled.
 
@@ -599,3 +600,45 @@ may use the network. Local integrity receipts are not publisher signatures or
 proof of all transitive dependency contents. On a new workspace, verify or
 restore the pinned scanner before intake; absence blocks rather than downloads.
 No new recurring task, paid model endpoint or classroom integration is needed.
+
+## November 28, 2026 — Task routes and master-prompt alignment
+
+**Goal and owner:** the coordinator connects the adopted intake and verification
+methods to the instructions a task actually loads. The scope is the existing
+public starter and separately maintained private operating sources; no new
+service, department, runtime or competing master is introduced.
+
+Added one task selector for ordinary preparation, changed shared resources,
+consequential code/prompt changes and third-party skill intake. Entry instructions
+point to it. The lesson prompt now explicitly conditions the full resource audit
+on producing or revising a shared resource; its timing, shortage and access checks
+remain. The room-reset prompt already had the appropriate condition and is
+unchanged. Consequential prompt changes now use actual output checks, the existing
+fresh-review handoff and separate local/target/classroom evidence. Source pointers
+must be updated deliberately; a saved instruction does not update account settings,
+old chats or schedules automatically. First-party prompt editing is not third-party
+skill intake.
+
+Preserved the historical synthetic lesson draft and identified its retained source
+revision rather than treating it as a trial of today's prompt. The undated initial
+milestone now points readers to dated results. The compact index remains within
+2,500 characters. All code, disabled profiles and private-data boundaries remain.
+
+**Actual checks:** public validation and all 147 existing tests passed. A bounded
+recall query returned the new task-route sources and its normal clipping notice.
+A separate worker produced 12 actual text drafts across six invented cases, using
+baseline and revised instructions. The coordinator inspected short-answer and
+message brevity, distinct section checkpoints, normal/short/access lesson variants,
+35/20-minute flows, a 45-minute work plan, a 10-minute cleanup proposal, stale
+revision evidence and SAFE-but-caveated skill handling. Teaching choices, unknowns,
+cleanup and re-entry were retained; ordinary planning did not require a scanner.
+The paired trial used one worker with both versions and expectations visible;
+incidental historical-note exposure is disclosed. It is not a blind benchmark,
+measured improvement or classroom trial. Detailed private companion revisions,
+trial outputs and preservation receipts stay in the existing private record.
+
+**Review and next action:** independent review receipts identify exact source
+hashes, inspected scope and context limits. Final hosted checks and publication
+are established by the live PR receipt. The coordinator applies the matching
+route to the next authorized task and records actual output evidence. Physical
+printing, device acceptance and classroom results still require their own checks.

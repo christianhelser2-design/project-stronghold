@@ -59,7 +59,9 @@ finished. Keep timers teacher-controlled; no automatic completion, grading or
 lesson advancement. A digital drawing review does not establish print scale,
 material fit or a successful physical build. Require actual tests before those claims.
 
-Retain readable instructions beside visuals; use words with color cues, meaningful
+For a task that produces or revises a shared resource, apply the resource review
+contract to the final version. Retain readable instructions beside visuals;
+use words with color cues, meaningful
 image descriptions, clear labels and an accessible digital alternative. Inspect
 actual final slides/print renders, keyboard operation and narrow/zoomed layouts
 where applicable. Check the source, hidden client data and exports for the intended

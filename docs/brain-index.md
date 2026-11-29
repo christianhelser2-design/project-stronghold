@@ -18,8 +18,8 @@ Check the branch, local tool presence and live PR before acting.
 - [SkillSpector intake](adoption.md#skillspector-intake--november-28-2026) uses
   pinned v2.13.7 and strict static snapshot checks. Missing, failed, caveated or
   flagged scans stop promotion. It is not a universal install hook or sandbox.
-- [Agent workflow](agent-workflow.md) separates source, implementation and fresh
-  review. ECC verification habits are adapted selectively; its original skill
+- [Agent workflow](agent-workflow.md) selects checks for drafts, resources,
+  prompt changes and skill intake. ECC habits are selective; its original skill
   and plugin remain inactive.
 - The first source workflow preserved, converted and retrieved the official
   NGA Monet PDF for an independently reviewed draft. Reuse the working guide's

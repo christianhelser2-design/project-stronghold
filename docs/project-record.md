@@ -485,3 +485,48 @@ short index is 2,464 characters. No private school input was imported. Snapshot,
 review-scope and publication receipts retain actual checks and UTC provenance.
 Next: use a named approved task to evaluate a broader capability; retain current
 source/voice/accessibility/geometry constraints and measure costs before expansion.
+
+## Resource review evidence contract — 2026-11-28 America/Detroit
+
+**Scope and owner:** The repository implementation task extends the two existing
+planning prompts, working guide and PR review checklist. Base source is commit
+`970df860f9cdc57509b6113fb90890868ff3e58d`. This public change contains generic
+methods and invented inputs only; actual resource inventories, source identifiers,
+review findings and private case updates stay outside this checkout.
+
+**Implemented locally:** Six review domains now cover accessibility,
+privacy/security, tracking, content rights, functionality and instructional
+agreement. Each check identifies its criterion, method, exact revision, result,
+evidence, reason, owner and next action. The source/output scope and exclusions
+are explicit. The existing prompts preserve verified lesson pacing, actual
+materials, student choice, numbered visual/text steps, cleanup and re-entry.
+
+The dependency-free `scripts/resource_review.py` validates an explicit record
+and reports remaining release-review blockers. It rejects empty evidence for
+observed results/applicability decisions; failed or unverified checks, mismatched
+artifact/revision, automation-only accessibility and missing independent review
+cannot produce a ready result. Synthetic evidence cannot clear a real release.
+The command reads only the named JSON, never fetches evidence or executes its
+text, and does not echo input values in its results/errors. Existing validation
+and CI now check the synthetic contract without private inputs or new services.
+
+**Evidence:** Baseline validation and 102 tests passed. After implementation,
+all 124 unit tests passed (19 review-contract tests and three validator integration
+cases added). The new cases exercise missing evidence/domains, stale versions,
+different artifacts, failed/unknown checks, self-review, synthetic release blocking,
+malformed/oversized input and inert evidence text. The invented example remains
+valid with its unresolved checks; it does not pretend an artifact was inspected.
+The W3C, DOJ and Copyright Office sources listed in the working guide were opened
+on the stated date. No exact district deadline or legal approval was inferred.
+
+**Limits and next action:** This is record validation, not a website scanner,
+full WCAG evaluation, identity verification, legal determination, deployment
+gate or live classroom trial. Schema validation cannot prove evidence truth or
+scope completeness. Both classroom profiles remain disabled; no model call,
+paid worker, new schedule or private integration was started. The coordinator
+independently reviewed all changed source, documentation, examples and tests;
+no material findings remained. A separate coordinator rerun passed validation and
+all 124 tests; staged whitespace checks passed. This review covers the generic
+implementation and invented evidence contract, not any real teaching artifact.
+Publication proceeds through the existing reviewed PR process; the PR and Git
+receipts establish the actual release, rather than this pre-publication note.

@@ -161,6 +161,80 @@ the 2028–29 cycle would open in August 2027, and applicants need one year of
 continuous NAEA membership. Those facts are a dated lead for a future eligibility
 check, not an open application or a reminder.
 
+## Resource review before release
+
+Use this contract when an authorized task changes a website, lesson page, slide,
+handout, sign or other shared resource. Reuse the existing project/case record;
+do not create a competing dashboard or copy private findings into this public
+starter. The two existing planning prompts point here. This adds no active
+agent, external service, account permission or schedule.
+
+Start with the actual editable source and intended output: record artifact,
+exact revision/hash, audience, owner, inspection date, included routes/files
+and exclusions. Match teacher, student and family outputs to the same verified
+lesson. Preserve the latest dated section report; a newer plan does not prove
+teaching or completion. Keep corrections within the requested scope.
+
+| Domain | Inspect the actual artifact | Record the practical result |
+| --- | --- | --- |
+| Accessibility | Text beside visual steps; headings, labels and meaningful descriptions; keyboard/focus, contrast, enlargement/reflow, captions and final digital/print renders as applicable. | Exact manual actions and automated results separately; identify untested assistive technology and physical printing. Use WCAG 2.1 AA as the web review baseline without claiming conformance from a sample. |
+| Privacy/security | Intended audience, access controls, source/hidden client data, storage and exports; credentials and private teacher/student information. | What was inspected, minimal private evidence, correction and any district decision. Hiding a panel is not access control; a scanner does not detect every identifying detail. |
+| Tracking | Actual scripts, cookies/storage, forms, embeds, third-party requests and transmission before/after any consent choice. | Observed inventory, purpose, data and approval limits. A banner or policy page alone does not establish correct behavior; do not invent legal policy. |
+| Rights | Each external image/material's original source, license/permission and allowed audience, format and modifications. | Asset-specific evidence and unresolved rights; a classroom subscription or educational purpose does not by itself establish public redistribution rights. |
+| Functionality | Important navigation, links/downloads, controls, timers, error states and supported phone/desktop behavior. | Reproduce the failure, test the correction and neighboring actions on the final version; login walls remain access limits rather than assumed broken links. |
+| Instruction | Target and verified standard, materials, numbered visual/text steps, choice, practice/check, realistic time/short fallback, cleanup, storage and re-entry. | Agreement among the exact lesson, slides and printout; distinguish planned, reported, observed and unverified. Preserve the learner's choices and teacher-controlled advancement. |
+
+For each check record **criterion; method; exact revision; Pass / Fail /
+Unverified / Not applicable; evidence; reason; owner; next action**. A blank,
+missing, inaccessible or merely proposed artifact is Unverified. Not applicable
+needs an inspected basis. A pass applies to the stated criterion and sample,
+not the entire category, site or school. Split distinct actions into separate
+checks rather than hiding an untested action under a category pass.
+
+The implementer corrects demonstrated problems, then a separate reviewer inspects
+the final artifact and evidence. Record the reviewer's role, exact revision,
+context limits, outcome and supporting receipt. Self-review remains self-review.
+Retest after changes; old passes cannot clear a new revision. Preserve existing
+release permissions and reversible versions. Refer district policy and legal
+judgments to their authorized owner rather than fabricating approval.
+
+### Check a review record locally
+
+The [invented example](../examples/resource-review.synthetic.json) demonstrates
+the contract without pretending that an artifact has been inspected:
+
+```bash
+python3 scripts/resource_review.py --input examples/resource-review.synthetic.json --artifact "Invented shape-arrangement instruction card" --revision fictional-v1
+```
+
+This reports a valid record with release review blocked. For a real task, keep
+the record in its approved private case, outside this checkout; supply its
+explicit path and the exact intended artifact identity and revision. Add `--require-ready` to return
+exit code 1 while any recorded check is Fail/Unverified, evidence refers to a
+different artifact or revision, the record is synthetic, applicable accessibility has no
+manual passing check, or independent review is incomplete. Invalid input returns
+2; valid input returns 0 unless that readiness flag finds a blocker.
+
+The command reads only that JSON and prints value-free status messages. It never
+opens evidence links, visits a site, runs tests listed in text, edits a resource,
+publishes, or grants approval. It validates evidence *fields*, not whether the
+evidence is true, complete, current or legally sufficient. A fabricated report
+could satisfy a schema; artifact inspection and the independent reviewer remain
+essential. Review freshness and relevant legal dates against current sources.
+
+Existing validation/CI checks the synthetic example's structure and privacy
+boundary. CI does not inspect private cases or block a production deployment;
+any enforced release integration must be implemented in the actual host.
+
+Primary reference guidance checked 2026-11-28:
+[W3C evaluation overview](https://www.w3.org/WAI/test-evaluate/) requires human
+evaluation alongside tools;
+[DOJ implementation guidance](https://www.ada.gov/resources/web-rule-first-steps/)
+addresses public-entity websites and course content; and the
+[Copyright Office fair-use explanation](https://www.copyright.gov/fair-use/)
+requires a case-specific analysis. These sources do not establish a particular
+district's deadline, approval, asset license or legal compliance.
+
 ## Make one change
 
 ```bash

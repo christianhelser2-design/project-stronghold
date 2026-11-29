@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "scope": {
+    "artifact": "Invented shape-arrangement instruction card",
+    "revision": "fictional-v1",
+    "audience": "student",
+    "author": "fictional-drafter",
+    "included": ["One hypothetical instruction card and its digital equivalent"],
+    "excluded": ["No real file, deployed site, student work, printer or classroom was tested"]
+  },
+  "checked_at": "2026-11-28",
+  "checks": [
+    {
+      "id": "access-steps",
+      "domain": "accessibility",
+      "criterion": "Instructions have readable text and meaningful descriptions; the digital version supports keyboard use and enlargement.",
+      "status": "unverified",
+      "method": "manual",
+      "revision": "fictional-v1",
+      "evidence": [],
+      "reason": "This input describes an invented artifact; no final card is supplied.",
+      "owner": "fictional-reviewer",
+      "next_action": "Inspect the exact final card and record the manual checks actually performed."
+    },
+    {
+      "id": "privacy-audience",
+      "domain": "privacy",
+      "criterion": "Student-facing text, exports and hidden data omit private records and teacher notes.",
+      "status": "unverified",
+      "method": "manual",
+      "revision": "fictional-v1",
+      "evidence": [],
+      "reason": "No final source, export or runtime payload has been inspected.",
+      "owner": "fictional-reviewer",
+      "next_action": "Inspect the relevant source and output privately, including non-visible data."
+    },
+    {
+      "id": "tracking-services",
+      "domain": "tracking",
+      "criterion": "The digital resource's embeds, forms and tracking have an observed inventory and appropriate use boundary.",
+      "status": "unverified",
+      "method": "manual",
+      "revision": "fictional-v1",
+      "evidence": [],
+      "reason": "A hypothetical paper card does not establish what a digital version transmits.",
+      "owner": "fictional-reviewer",
+      "next_action": "Inspect implemented services and actual requests without submitting real information."
+    },
+    {
+      "id": "rights-images",
+      "domain": "rights",
+      "criterion": "Each image has a source and permission basis for the intended audience and format.",
+      "status": "unverified",
+      "method": "source",
+      "revision": "fictional-v1",
+      "evidence": [],
+      "reason": "The draft proposes an original drawing but does not supply or verify the final asset.",
+      "owner": "fictional-reviewer",
+      "next_action": "Record original authorship or the exact asset's reuse terms before sharing."
+    },
+    {
+      "id": "function-open-print",
+      "domain": "functionality",
+      "criterion": "The offered link opens the intended card; the rendered download is readable and complete.",
+      "status": "unverified",
+      "method": "manual",
+      "revision": "fictional-v1",
+      "evidence": [],
+      "reason": "No link, exported file or print render was provided.",
+      "owner": "fictional-reviewer",
+      "next_action": "Open the exact download and inspect its final render; keep physical printing unverified."
+    },
+    {
+      "id": "instruction-match",
+      "domain": "instruction",
+      "criterion": "Target, numbered steps, materials, choice, check, shortened fallback, cleanup and re-entry agree.",
+      "status": "unverified",
+      "method": "manual",
+      "revision": "fictional-v1",
+      "evidence": [],
+      "reason": "Only an invented input exists, without a current approved lesson and final resource pair.",
+      "owner": "fictional-reviewer",
+      "next_action": "Compare the final resource with its exact lesson source and record differences without inferring progress."
+    }
+  ],
+  "review": {
+    "reviewer": null,
+    "independent": false,
+    "revision": "fictional-v1",
+    "status": "unverified",
+    "evidence": [],
+    "reason": "No separate artifact review has occurred; this is a contract example."
+  }
+}

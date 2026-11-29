@@ -10,8 +10,10 @@ import tomllib
 
 if __package__:
     from .briefing import validate_snapshot
+    from .resource_review import validate_record
 else:
     from briefing import validate_snapshot
+    from resource_review import validate_record
 
 REQUIRED = {
     "README.md", "AGENTS.md", ".gitignore", "docs/privacy.md",
@@ -27,6 +29,8 @@ REQUIRED = {
     "examples/lesson-readiness.draft.md",
     "scripts/briefing.py", "tests/test_briefing.py", "docs/briefing.md",
     "examples/briefing.synthetic.json",
+    "scripts/resource_review.py", "tests/test_resource_review.py",
+    "examples/resource-review.synthetic.json",
 }
 PRIVATE_PARTS = {"private", "data", "exports", "uploads", "local", ".venv", "node_modules",
                  ".swarm", ".claude-flow"}
@@ -117,6 +121,14 @@ def safe_reference(value, names):
 
 
 def check_contract(name, data, names):
+    if name == "examples/resource-review.synthetic.json":
+        try:
+            validate_record(data)
+        except (ValueError, TypeError):
+            return ["invalid resource review contract"]
+        if data["synthetic"] is not True:
+            return ["resource review example must remain synthetic"]
+        return []
     if name == "examples/briefing.synthetic.json":
         try:
             validate_snapshot(data)

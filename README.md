@@ -15,6 +15,9 @@ records and school operations in approved private systems. Read the
 3. Review the result for usable steps, honest unknowns and a clear finish.
    Record an improvement only when the trial reveals a real problem.
 
+Use [the task routes](docs/agent-workflow.md#choose-the-checks-for-this-task)
+to distinguish planning drafts, resource releases, prompt changes and skill intake.
+
 The JSON agent profiles are **disabled configuration templates**, not installed
 or running agents. No model API, account connection, scheduling or paid service is
 required for this starter. This repository does not run a classroom application.

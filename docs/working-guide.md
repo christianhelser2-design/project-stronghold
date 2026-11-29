@@ -192,7 +192,8 @@ not the entire category, site or school. Split distinct actions into separate
 checks rather than hiding an untested action under a category pass.
 
 The implementer corrects demonstrated problems, then a separate reviewer inspects
-the final artifact and evidence. Record the reviewer's role, exact revision,
+the final artifact and evidence using the [bounded fresh-review handoff](agent-workflow.md).
+Record the reviewer's role, exact revision,
 context limits, outcome and supporting receipt. Self-review remains self-review.
 Retest after changes; old passes cannot clear a new revision. Preserve existing
 release permissions and reversible versions. Refer district policy and legal

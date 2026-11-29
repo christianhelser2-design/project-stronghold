@@ -1,7 +1,9 @@
 # Synthetic lesson readiness draft
 
 **Source:** [invented lesson input](lesson.synthetic.json), fictional revision 1;
-[planning prompt](../prompts/lesson-readiness.md).
+[historical planning prompt](https://github.com/christianhelser2-design/project-stronghold/blob/12dfaa16d4956ee92c063c6ef5c1dbf33bd13f8c/prompts/lesson-readiness.md).
+This retained November 27 draft predates the later review routes; it is not a
+trial of the [current prompt](../prompts/lesson-readiness.md).
 All inputs are synthetic. This assistant draft is not classroom-agent execution,
 teacher approval or progress evidence.
 

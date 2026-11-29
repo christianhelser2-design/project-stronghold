@@ -7,6 +7,20 @@ workers. Existing `agents/*.example.json` remain disabled classroom templates;
 the workflow below runs as explicit assistant tasks, with no schedule or account
 access added.
 
+## Choose the checks for this task
+
+| Work requested | Applicable route |
+| --- | --- |
+| Ordinary lesson or room draft | Use the existing prompt and its readiness checks; retain assumptions and the next small teacher action. |
+| Producing or revising a shared resource | Add the [resource review contract](working-guide.md#resource-review-before-release) for the exact version and audience, with applicable manual checks. |
+| Consequential code or reusable prompt change | Define success/failure conditions, inspect actual output and diff, and use the bounded fresh-review handoff below. |
+| Adding or updating a third-party skill | Use [SkillSpector intake](adoption.md#skillspector-intake--november-28-2026), review other plugin components and permissions separately, then compare usefulness on the same invented task. |
+
+These routes may combine when the requested work does. An ordinary planning
+draft does not require a scanner or a full release audit. Updating this project's
+own prompt is not third-party skill intake. When adding sourced knowledge, use
+the existing source workflow and reuse verified receipts where still current.
+
 | Role | Input and useful output | Finish check |
 | --- | --- | --- |
 | Coordinator | Current request, short memory index and one bounded goal; choose source and next action. | Scope, owner, dependencies and actual next action are explicit. |
@@ -70,9 +84,13 @@ missing, failed, incomplete or caution results. Review plugin hooks, commands,
 tool servers and their permissions separately. A scanner pass covers its recorded
 static scope; the invented-task comparison still determines usefulness.
 
-For consequential code changes, write the success and failure conditions before
-implementation. The implementer runs the relevant checks, and a fresh reviewer
-compares the diff with that evidence before the coordinator reports completion.
+For consequential code, prompt or resource changes, state success and failure
+conditions before implementation. Check the exact final revision with methods
+suited to the change; a fresh reviewer compares the result and diff with the
+evidence before completion is reported. For prompts, inspect actual outputs from
+a few realistic invented cases; keyword assertions do not establish usefulness.
+Distinguish local checks, target-environment acceptance and actual classroom use;
+leave unperformed checks Unverified.
 This selectively adapts ECC's
 [verification workflow](https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/verification-loop/SKILL.md)
 and [manual adaptation guide](https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/docs/MANUAL-ADAPTATION-GUIDE.md)
@@ -81,6 +99,13 @@ copy its language-specific commands, blanket coverage target or secret-printing
 search examples. Report finding counts and safe locations, never matched values.
 Do not add tests solely to mirror low-impact edits. No ECC plugin, hook runtime,
 account integration or automatic instruction learning is enabled by this method.
+
+When adopting a method, update the instructions that the relevant task actually
+loads: the operating route, affected reusable prompt and current source pointers.
+Update an authorized private master separately in its existing location; keep
+private content out of this repository. Record each changed source and any
+inaccessible or unchanged destination once. A saved prompt does not propagate to
+account settings, old chats, schedules or every other prompt automatically.
 
 ## Minimal implementation and setup advice
 
@@ -118,9 +143,10 @@ this source adoption.
 
 ## Executed synthetic example
 
-[The saved lesson-readiness draft](../examples/lesson-readiness.draft.md) uses the
-existing invented input and the original prompt. An assistant prepared it; a
-second assistant compared it with that input. The 40-minute sequence sums
+[The saved lesson-readiness draft](../examples/lesson-readiness.draft.md) retains
+the invented input and a historical source pin. It predates the later review
+routes and is not acceptance evidence for a revised prompt. An assistant prepared
+it, and a second assistant compared it with that input. The 40-minute sequence sums
 correctly, preserves the two shape/line checks and student choice, and leaves
 headcount, stock, progress, standard and visuals unverified. It is a digital
 draft, not classroom execution or teacher approval.

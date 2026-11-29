@@ -18,9 +18,9 @@ Check the branch, local tool presence and live PR before acting.
 - [SkillSpector intake](adoption.md#skillspector-intake--november-28-2026) uses
   pinned v2.13.7 and strict static snapshot checks. Missing, failed, caveated or
   flagged scans stop promotion. It is not a universal install hook or sandbox.
-- [Agent workflow](agent-workflow.md) selects checks for drafts, resources,
-  prompt changes and skill intake. ECC habits are selective; its original skill
-  and plugin remain inactive.
+- [Agent workflow](agent-workflow.md) routes five teacher requests through two
+  prompts, with proportionate draft, resource, prompt and intake checks.
+  ECC habits are selective; its original skill and plugin remain inactive.
 - The first source workflow preserved, converted and retrieved the official
   NGA Monet PDF for an independently reviewed draft. Reuse the working guide's
   source workflow; keep private records outside public memory/test stores.
@@ -31,8 +31,8 @@ Check the branch, local tool presence and live PR before acting.
 python3 scripts/recall.py "skill intake" --max-chars 2000
 ```
 
-Open cited sources before relying on a claim. No-match does not prove absence.
-Recall searches approved public Markdown, not private files or runtime caches.
+Open cited sources; no-match does not prove absence. Recall searches approved
+public Markdown only.
 
 | Question | Authoritative source |
 | --- | --- |

@@ -642,3 +642,42 @@ hashes, inspected scope and context limits. Final hosted checks and publication
 are established by the live PR receipt. The coordinator applies the matching
 route to the next authorized task and records actual output evidence. Physical
 printing, device acceptance and classroom results still require their own checks.
+
+## November 28, 2026 — Five practical teaching requests
+
+**Goal and owner:** the coordinator adapts five teacher-request categories from
+the linked AI4Teachers carousel into the existing two prompts and content-drafter
+role. The six source slides and caption were inspected. This is original
+first-party prompt maintenance; no upstream skill package or source artwork was
+installed or republished.
+
+The lesson prompt now selects a full lesson, one activity with a same-goal
+fallback, or a visual skill builder with material-accurate intermediate steps,
+practice, student choice and an observable check. Separate section checkpoints
+remain separate. The routine prompt supplies teacher words, student actions, a
+visible check and a respectful restart; recording can wait until feasible. Family
+updates default to one concise factual draft with completed and planned work
+distinguished. Small questions keep proportionate answers.
+
+**Actual checks:** a separate worker produced eight text responses to wholly
+invented lesson, activity, handout, routine, family, calculation, planning and
+review-charter requests, without the acceptance checklist or peer verdicts. The
+coordinator checked source agreement, 40/20-minute lesson timing, an 8/4-minute
+activity with shared supplies, intermediate pencil-overlap specifications, a
+10-minute preparation budget, factual family wording, a one-line calculation and
+a 15-minute weekly capacity limit. The handout request remained a text/layout
+specification; the review charter remained a design. The detailed inputs, raw
+outputs, exact source hashes and independent-review findings stay in the existing
+private record.
+
+Public-data validation and all 147 existing repository tests passed. The final
+source manifest and reviewed staged diff bind these local checks to this
+five-file revision. Hosted PR checks and publication status must be confirmed
+from the live PR receipt. Existing code, profiles, toolbox entries and services remain
+unchanged. These are output and preservation checks, not a controlled comparison,
+measured time savings, a rendered handout trial or classroom evidence.
+
+**Next action:** use the relevant route for the next authorized teaching request,
+with current section evidence and available materials. Actual printed resources,
+physical fit and classroom outcomes require their own evidence. No recurring
+task, external message or school-system change was created.

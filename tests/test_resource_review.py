@@ -7,7 +7,7 @@ import sys
 import tempfile
 import unittest
 
-from scripts.resource_review import MAX_BYTES, load_record, release_blockers, validate_record
+from scripts.resource_review import APP_PRIVACY_CHECKS, MAX_BYTES, load_record, release_blockers, validate_record
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -152,6 +152,43 @@ class ResourceReviewTests(unittest.TestCase):
         return subprocess.run([sys.executable, str(ROOT / "scripts/resource_review.py"),
                                "--input", str(path), "--artifact", ARTIFACT, "--revision", "fictional-v1", *args],
                               capture_output=True, text=True)
+
+    def app_record(self):
+        record = self.complete_record()
+        privacy = next(check for check in record["checks"] if check["domain"] == "privacy")
+        for check_id in sorted(APP_PRIVACY_CHECKS):
+            record["checks"].append(dict(privacy, id=check_id))
+        return record
+
+    def test_app_mode_rejects_generic_omission_and_misclassified_check(self):
+        blocker = "app release is missing required privacy/security checks"
+        self.assertIn(blocker, release_blockers(
+            self.complete_record(), "fictional-v1", ARTIFACT, app_release=True))
+        record = self.app_record()
+        self.assertEqual(release_blockers(record, "fictional-v1", ARTIFACT, app_release=True), [])
+        next(check for check in record["checks"] if check["id"] == "family-export-private-data")[
+            "domain"] = "functionality"
+        self.assertIn(blocker, release_blockers(record, "fictional-v1", ARTIFACT, app_release=True))
+
+    def test_app_mode_inventory_cannot_be_waived_and_unknown_remains_blocked(self):
+        for check_id in ("release-secrets", "release-dependencies"):
+            with self.subTest(check_id=check_id):
+                record = self.app_record()
+                check = next(check for check in record["checks"] if check["id"] == check_id)
+                check["status"] = "not_applicable"
+                self.assertIn("app release requires secrets and dependency inventory evidence",
+                              release_blockers(record, "fictional-v1", ARTIFACT, app_release=True))
+        record = self.app_record()
+        next(check for check in record["checks"] if check["id"] == "teacher-route-access")[
+            "status"] = "unverified"
+        self.assertIn("one or more checks are failed or unverified",
+                      release_blockers(record, "fictional-v1", ARTIFACT, app_release=True))
+
+    def test_app_cli_reports_missing_rows_without_inspecting_a_site(self):
+        result = self.run_cli(EXAMPLE, "--app-release", "--require-ready")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("app release is missing required privacy/security checks", result.stdout)
+        self.assertIn("No resource was inspected", result.stdout)
 
     def test_cli_distinguishes_valid_record_from_release_readiness(self):
         result = self.run_cli(EXAMPLE)

@@ -681,3 +681,14 @@ measured time savings, a rendered handout trial or classroom evidence.
 with current section evidence and available materials. Actual printed resources,
 physical fit and classroom outcomes require their own evidence. No recurring
 task, external message or school-system change was created.
+
+## Web app release evidence
+
+The existing resource review now has an explicit web app mode. It keeps
+teacher access, family-export privacy, secrets, and dependency evidence
+separate, and rejects a generic privacy pass in place of any required row.
+The record checker remains offline and does not establish the truth of the
+evidence, change app protections, or control hosting. The starter validator
+and 150 local unit tests passed, including invented omission, classification,
+unknown state and inventory-exemption cases. Next: independent review and
+actual candidate evidence in the approved private release case.

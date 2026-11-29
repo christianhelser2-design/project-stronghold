@@ -44,6 +44,12 @@ Actual section records belong only in approved private systems outside this repo
    way to show the same goal. Do not infer diagnoses or individual accommodations.
 7. **Handoff:** actual starting point, proposed next checkpoint, unresolved sources
    and where the teacher should record the actual stopping point privately.
+8. **Resource review:** when producing or revising a page, deck, handout or visual,
+   identify the exact source and output revision, audience, included checks and
+   exclusions. Apply the [resource review contract](../docs/working-guide.md#resource-review-before-release).
+   Record accessibility, privacy/security, tracking, content rights, functionality
+   and instructional agreement as Pass / Fail / Unverified / Not applicable, with
+   evidence and a reason. A proposed visual or an inaccessible file is Unverified.
 
 ## Checks and limits
 
@@ -52,6 +58,17 @@ Mark proposal versus completed work. Class pacing never implies every student
 finished. Keep timers teacher-controlled; no automatic completion, grading or
 lesson advancement. A digital drawing review does not establish print scale,
 material fit or a successful physical build. Require actual tests before those claims.
+
+Retain readable instructions beside visuals; use words with color cues, meaningful
+image descriptions, clear labels and an accessible digital alternative. Inspect
+actual final slides/print renders, keyboard operation and narrow/zoomed layouts
+where applicable. Check the source, hidden client data and exports for the intended
+audience; a hidden teacher panel is not access control. Inventory actual embeds,
+forms and tracking before proposing notices or consent controls. Preserve district
+policy decisions and image-specific rights; do not invent a policy or infer rights
+from educational use. Ask a separate reviewer to inspect the corrected version;
+if unavailable, keep that review Unverified. Automated results do not establish
+WCAG conformance, privacy compliance, legal approval or classroom success.
 
 Draft only. Do not send messages, change school records, connect accounts, schedule
 work or claim to update a Launchpad. End with the next small teacher action.

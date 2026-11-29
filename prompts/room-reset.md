@@ -22,6 +22,15 @@ understandable with words plus a simple visual/label description. Keep routes an
 teacher visibility clear; flag physical fit or access questions for on-site checking.
 Do not invent dimensions, completed installations or measured time savings.
 
+If this task creates a cleanup sign, label, handout or digital resource, apply the
+[resource review contract](../docs/working-guide.md#resource-review-before-release)
+to that exact version. Pair color with readable words/visual cues, check final
+print layout and a digital alternative, and keep private notes out of student
+outputs. Record image rights, actual links/embeds and any untested physical fit.
+Use evidence-backed Pass / Fail / Unverified / Not applicable results; a digital
+check does not prove a sign was printed or a cleanup station works. A separate
+reviewer checks the finished resource when available; otherwise state the limit.
+
 Finish with what to leave alone this week and one observation to collect during the
 next class. This is a proposed trial, not a recurring automation. No purchases,
 messages, room modifications or new tracking systems are authorized by this prompt.

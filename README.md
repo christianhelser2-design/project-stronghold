@@ -58,6 +58,13 @@ fetch accounts or update records. A snapshot is a dated handoff, not a live feed
 
 ## Run the checks
 
+For changed teaching or web resources, follow the
+[resource review contract](docs/working-guide.md#resource-review-before-release).
+It extends the existing prompts and case record with six explicit review domains,
+exact revisions, evidence and honest unknowns. The local validator checks the
+record's structure; it does not inspect a site or certify compliance. No new
+service, active agent or schedule is added.
+
 Requires Git and Python 3.11 or newer. No third-party Python packages are needed.
 From the repository folder:
 

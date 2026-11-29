@@ -58,6 +58,24 @@ class ValidationTests(unittest.TestCase):
         self.write("examples/briefing.other.json", text)
         self.assert_rejected("unsupported JSON contract")
 
+    def test_resource_review_example_must_remain_synthetic(self):
+        self.change_json("examples/resource-review.synthetic.json", "synthetic", False)
+        self.assert_rejected("resource review example must remain synthetic")
+
+    def test_resource_review_missing_domain_is_rejected_by_main_validator(self):
+        path = "examples/resource-review.synthetic.json"
+        data = json.loads((self.root / path).read_text())
+        data["checks"][-1]["domain"] = "rights"
+        self.write(path, json.dumps(data))
+        self.assert_rejected("invalid resource review contract")
+
+    def test_resource_review_pass_without_evidence_is_rejected(self):
+        path = "examples/resource-review.synthetic.json"
+        data = json.loads((self.root / path).read_text())
+        data["checks"][0]["status"] = "pass"
+        self.write(path, json.dumps(data))
+        self.assert_rejected("invalid resource review contract")
+
     def test_malformed_json_fails(self):
         self.write("examples/lesson.synthetic.json", "{")
         self.assert_rejected("invalid JSON")

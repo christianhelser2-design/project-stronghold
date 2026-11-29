@@ -28,6 +28,7 @@ def registry(project, root):
         "caveman": item("caveman", "run-local.sh"),
         "hermes": item("hermes", "run-local.py", sys.executable, kind="manual-agent"),
         "agent-reach": item("agent-reach", "run-local.py", sys.executable, kind="manual-agent"),
+        "skillspector": item("skillspector", ".venv/bin/skillspector", kind="skill-intake"),
         "mem0": item("mem0", ".venv/bin/python", kind="sdk",
                      env={"MEM0_TELEMETRY": "false", "MEM0_DIR": local("mem0", "state/config"),
                           "FASTEMBED_CACHE_PATH": local("mem0", "models"),
@@ -48,6 +49,8 @@ def registry(project, root):
     }
     tools["context7"]["command"] += ["--transport", "stdio"]
     tools["ruflo"]["command"] = ["npx", "--offline", "--yes"]
+    # Scanner execution always goes through the project policy, never raw flags.
+    tools["skillspector"]["command"] = [sys.executable, str(project / "scripts/skill_gate.py")]
     return tools
 
 

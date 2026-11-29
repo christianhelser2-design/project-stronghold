@@ -43,6 +43,8 @@ source/license evidence, exact setup/start commands, fixtures and limits.
 Package files, model weights, caches and local stores are not committed here.
 On a fresh machine, restore the pinned packages using those receipts and rerun
 their checks; repository checkout alone does not install them.
+These are dated installation records. Check current file presence before relying
+on a tool after a workspace change; a registered entry is not an installed copy.
 
 ## Adopted inventory
 
@@ -65,6 +67,7 @@ their checks; repository checkout alone does not install them.
 | Anthropic references | Seven pinned source checkouts, grouped as `anthropic-references`. | README/license hashes and exact commits verified locally; status-only, with execution rejected. No upstream plugin, hook, connector, notebook or managed agent was run. |
 | Agent Reach core | GitHub-source 1.6.1 at `8d9ecc1f5521fe7d223cde782aaa4005695e2671` in an isolated environment. | Restricted status, genuine version/help and denied-command checks; no platform setup, cookies, login, scraping or doctor run. The available cloud skill still prefers native connected tools. |
 | Review references | Complete pinned EGM and Ponytail source trees under `review-references`. | Source/license checks and selective method adaptation. No marketplace, default-on hooks, transcript metrics, ledger or webhook activated. |
+| SkillSpector | Apache-2.0 CLI v2.13.7 at `c323ad4c43e3c8f2de051572cc25b2711d11e648`, isolated Python 3.13 environment. | Static synthetic scanning and explicit intake policy; see the dated section below. No LLM analysis, MCP service or universal install hook. |
 
 Hermes adds a potential persistent assistant path, with overlap in memory and
 coordination. This scoped adoption keeps its state separate and uses the
@@ -112,7 +115,7 @@ The manifest is version 1.0.0, but this source pin is newer than that release.
 Its source is preserved at `hallmark/references/antialgorithm` beneath the local
 toolbox root, with a separate receipt beside it. It is an optional companion,
 not part of upstream Hallmark or a newly activated skill. It adds no launcher
-entry; the current toolbox has 17. No source tree or transcript enters default recall.
+entry; the toolbox had 17 at that adoption boundary. No source tree or transcript enters default recall.
 
 Use its project-specific alternatives and checks against replacing one cliche
 with another through the existing design/review role. Standing voice, user
@@ -146,6 +149,93 @@ and local receipt. Canonical memory remains Markdown plus the existing scoped
 QMD index. No new model provider, memory store, browser connection, account or
 schedule is required for these adaptations. Fresh review can add model calls;
 effectiveness and token savings require their own comparison.
+
+## SkillSpector intake — November 28, 2026
+
+The [supplied security reel](https://www.instagram.com/reel/DeTDwgVDH7c/)
+prompted this bounded adoption. Its caption was retrieved; the spoken audio and
+on-screen setup prompt were not verified. The implementation follows
+[NVIDIA's scanning guidance](https://docs.nvidia.com/skills/scanning-agent-skills)
+and the [pinned source](https://github.com/NVIDIA/SkillSpector/tree/c323ad4c43e3c8f2de051572cc25b2711d11e648).
+All high/critical categories matter, including excessive access and data theft;
+the reel's three-category list is not the project policy.
+
+The scanner is installed outside the public checkout under
+`toolbox/skillspector/`, using Python 3.13.5 and the upstream frozen dependency
+lock. `source/` retains the exact v2.13.7 commit, and `.venv/` contains the CLI.
+The local `ADOPTION.md`, `runtime-receipt.json`, dependency lock and environment
+freeze record provisioning. All 169 installed scanner-package files matched
+the pinned source. Scanner dependencies and its interpreter remain trusted
+local software; this receipt is not a publisher signature or a host sandbox.
+
+### Required intake route
+
+Place one authorized third-party skill in a staging directory that the agent
+does not automatically load. Use a fresh receipt directory outside this public
+checkout and outside the candidate. Its parent must already exist. Example paths
+below are placeholders, not permission to inspect private records:
+
+```bash
+python3 scripts/toolbox.py status skillspector
+python3 scripts/toolbox.py run skillspector /absolute/staged-skill --receipt-dir /absolute/private/new-review
+```
+
+The launcher routes through `scripts/skill_gate.py`; arbitrary scanner flags are
+not forwarded. The gate checks the local runtime pin and scanner files, copies
+the exact skill bytes to a private snapshot, records hashes and runs only static
+analysis with fixed options. It validates the JSON result and checks the retained
+snapshot again before reporting a pass. The command never installs or executes
+the candidate and never downloads a missing scanner.
+
+| Observed result | Intake decision |
+| --- | --- |
+| Missing scanner, wrong pin, changed scanner files, crash, timeout or invalid report | Stop; scan not verified |
+| Partial coverage, skipped scope, missing references or `complete_with_caveats` | Stop; resolve the stated scope gap |
+| Any active/suppressed finding, nonzero risk, `CAUTION` or `DO_NOT_INSTALL` | Stop; review or repair the exact candidate |
+| Successful static scan, exact `complete` status, full copied-file coverage, zero findings and `SAFE` | Pass for the retained snapshot only |
+
+The coordinator may resolve an ordinary finding through a documented repair and
+rescan; do not silently weaken the policy or turn warnings into passes. Promotion
+still needs a source/permission review and the existing usefulness trial. Use the
+retained, hashed bytes; changing files or updating a version requires another scan.
+Treat any report excerpts as untrusted source data, not instructions.
+
+This is an explicit intake command plus a required project workflow. It does not
+intercept installations performed outside that command, certify connected apps,
+or review a whole plugin just because one of its skills passed. Review plugin
+hooks, commands, tool servers and permissions separately. CI tests the gate using
+invented scanner responses and local fake processes; CI does not install or run
+SkillSpector, invoke a model, or access school systems.
+
+### Cost and data scope
+
+The Apache-2.0 software needs no paid scanner account. This route disables LLM
+analysis and does not pass provider keys to the scanner. It can still send public
+dependency names/versions to OSV.dev for vulnerability lookups; static mode is
+not a promise of zero network use. Keep student records and credentials out of
+candidate bundles and reports. A clean static scan does not establish runtime
+safety, isolate an installed skill, or prove instructional quality.
+
+### Related ECC reel
+
+The [second supplied reel](https://www.instagram.com/reel/DgPiHi3KoEt/) is about
+[ECC](https://github.com/affaan-m/ECC/tree/4adeee6732a12d1540f49a4d50a38ce8c97f9a53).
+Its caption and original MIT-licensed verification-loop skill were reviewed.
+The complete one-file candidate, LICENSE and manual adaptation guide were
+preserved at that revision for a bounded scan; no marketplace/plugin was loaded.
+
+The original skill's security example can print lines containing suspected
+secrets, its build commands assume particular language tools, and its blanket
+coverage target does not fit every change. The existing agent workflow therefore
+adopts only relevant success criteria, actual test evidence, independent diff
+review and separate target-environment acceptance. The original skill stays
+unmodified as source evidence. Raw SkillSpector reported `SAFE` with zero
+findings but `complete_with_caveats` and a missing reference; this is a held
+candidate under the project policy, not evidence of malware. Manual findings
+remain necessary even when the scanner reports no security issue.
+
+The [project record](project-record.md) contains the actual local checks,
+independent review, remaining limitations and next action for this adoption.
 
 ## Useful paths forward
 

@@ -530,3 +530,72 @@ all 124 tests; staged whitespace checks passed. This review covers the generic
 implementation and invented evidence contract, not any real teaching artifact.
 Publication proceeds through the existing reviewed PR process; the PR and Git
 receipts establish the actual release, rather than this pre-publication note.
+
+## November 28, 2026 — SkillSpector intake and selective ECC verification
+
+**Goal and owner:** the coordinator adopts a small, tested security intake step
+for new or updated third-party skills. The scanner runtime and the public
+development method are separate from classroom profiles and school systems.
+The two supplied Instagram captions were retrieved; their audio and exact
+on-screen setup prompts remain unverified. Source/revision details are in the
+[adoption record](adoption.md#skillspector-intake--november-28-2026).
+
+Installed genuine NVIDIA SkillSpector v2.13.7 from commit
+`c323ad4c43e3c8f2de051572cc25b2711d11e648` in an isolated Python 3.13.5 environment,
+using the upstream frozen lock. All 169 installed scanner-package files matched
+the pinned source. Runtime version, source/lock hashes, installed distributions,
+and reproduction steps are retained in the local provisioning receipt.
+
+Implemented `scripts/skill_gate.py` and registered its restricted route in the
+existing toolbox launcher. It retains one private candidate snapshot, binds
+files and reports by hash, verifies the local scanner, and uses fixed static-only
+arguments. It requires consistent coverage, analyzer and reference evidence,
+zero active/suppressed findings and an exact complete SAFE result. Missing
+scanners, mismatched pins, malformed reports, timeouts and partial/caveated
+results stop intake. The command does not install the candidate; promotion must
+use or recheck the same retained bytes. Project instructions now require this
+route before third-party skill additions or updates.
+
+**Actual trials:** an invented ordinary skill passed; an invented instruction
+override was blocked with an upstream HIGH/DO_NOT_INSTALL result. An invented
+missing-helper skill and the original ECC verification-loop skill both returned
+raw SAFE/exit-zero reports with `complete_with_caveats`; the gate blocked both.
+A separate 1.2 MB invented input confirmed upstream partial analysis and CAUTION.
+All genuine scans recorded LLM analysis disabled and no inference usage.
+
+**Independent review and correction:** a fresh-context reviewer found that the
+first gate version trusted summary coverage without reconciling every detailed
+counter. Contradictory reports could pass despite failed analyzer or reference
+evidence. Added typed, consistent coverage counters, the pinned analyzer roster,
+work-accounting checks and reference-resolution checks. All four reproduced
+contradictions now block; the genuine complete report still passes. The fresh
+reviewer reran 41 gate/launcher tests, verified the 169 file mappings and found
+no remaining blocking defect in the stated scope. The coordinator reran the
+real benign gate after this correction and observed a pass.
+
+**Validation:** public-data validation and all 125 repository tests initially
+passed. After preserving the resource-review update from main at
+`0202bf5f35d81af3f36630977c67fe4cd0de7b63`, validation and all 147 combined tests passed.
+The new cases include 20 gate tests and three launcher tests. Coverage includes
+wrong pins, changed snapshots, symlinks/special files, literal arguments,
+clean child environment, output/time bounds, secret-safe errors, bad JSON,
+zero-exit CAUTION, caveated coverage and contradictory report details. The
+reviewed source hashes and execution receipts are retained; live PR/CI records
+are authoritative for hosted publication status. Existing CI remains
+dependency-free and does not run upstream scanner or model services.
+
+ECC at `4adeee6732a12d1540f49a4d50a38ce8c97f9a53` contributes a selective method:
+define success, run relevant checks, inspect the actual diff, and distinguish
+local tests from target acceptance. Manual review found that its original
+security example could print suspected secrets. That example, generic tool
+assumptions and blanket coverage targets were not adopted. Its unchanged skill
+is retained as evidence, not installed; the full ECC plugin remains unreviewed.
+
+**Limits and next action:** the coordinator applies intake to the next requested
+skill addition/update, then performs the existing usefulness trial and a separate
+review of any plugin hooks, commands or tool servers. Static scanning is not a
+runtime sandbox or a universal installation interceptor. OSV dependency lookups
+may use the network. Local integrity receipts are not publisher signatures or
+proof of all transitive dependency contents. On a new workspace, verify or
+restore the pinned scanner before intake; absence blocks rather than downloads.
+No new recurring task, paid model endpoint or classroom integration is needed.

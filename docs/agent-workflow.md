@@ -63,6 +63,25 @@ unknowns, failure handling, output size and time. Record actual model tokens onl
 when the host supplies them. This is the next evaluation method, not a claim that
 all upstream skills or model-backed workflows have passed it.
 
+First run the [SkillSpector intake](adoption.md#skillspector-intake--november-28-2026)
+on every new or updated third-party skill. The coordinator checks the source and
+revision, reviews the private scan receipt and exact candidate hash, and stops on
+missing, failed, incomplete or caution results. Review plugin hooks, commands,
+tool servers and their permissions separately. A scanner pass covers its recorded
+static scope; the invented-task comparison still determines usefulness.
+
+For consequential code changes, write the success and failure conditions before
+implementation. The implementer runs the relevant checks, and a fresh reviewer
+compares the diff with that evidence before the coordinator reports completion.
+This selectively adapts ECC's
+[verification workflow](https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/verification-loop/SKILL.md)
+and [manual adaptation guide](https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/docs/MANUAL-ADAPTATION-GUIDE.md)
+through the existing roles. Use checks appropriate to this repository; do not
+copy its language-specific commands, blanket coverage target or secret-printing
+search examples. Report finding counts and safe locations, never matched values.
+Do not add tests solely to mirror low-impact edits. No ECC plugin, hook runtime,
+account integration or automatic instruction learning is enabled by this method.
+
 ## Minimal implementation and setup advice
 
 Use the [review references](adoption.md#five-caption-recommendations--scoped-adoption)

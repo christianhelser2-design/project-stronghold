@@ -62,6 +62,38 @@ class ToolboxTests(unittest.TestCase):
         self.assertIn("missing", result.stderr.lower())
         self.assertFalse(marker.exists())
 
+    def test_scanner_status_does_not_execute_scanner_or_gate(self):
+        marker = self.root / "unexpected-scan"
+        self.fake("skillspector/.venv/bin/skillspector",
+                  f"from pathlib import Path\nPath({str(marker)!r}).touch()")
+        result = self.invoke("status", "skillspector")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("skill-intake", result.stdout)
+        self.assertIn("entry=present", result.stdout)
+        self.assertFalse(marker.exists())
+
+    def test_scanner_run_routes_to_policy_and_preserves_denial(self):
+        project = self.project()
+        marker = self.root / "raw-scanner-must-not-run"
+        self.fake("skillspector/.venv/bin/skillspector",
+                  f"from pathlib import Path\nPath({str(marker)!r}).touch()")
+        gate = project / "scripts/skill_gate.py"
+        gate.write_text("import json, sys\nprint(json.dumps(sys.argv[1:]))\nsys.exit(2)\n")
+        args = ["invented candidate", "--receipt-dir", "invented receipt"]
+        result = self.invoke("run", "skillspector", *args, project=project)
+        self.assertEqual(result.returncode, 2, result.stderr)
+        self.assertEqual(json.loads(result.stdout), args)
+        self.assertFalse(marker.exists())
+
+    def test_missing_scanner_never_runs_policy_or_installer(self):
+        project = self.project()
+        marker = self.root / "unexpected-gate"
+        (project / "scripts/skill_gate.py").write_text(
+            f"from pathlib import Path\nPath({str(marker)!r}).touch()\n")
+        result = self.invoke("run", "skillspector", "invented", project=project)
+        self.assertEqual(result.returncode, 127)
+        self.assertFalse(marker.exists())
+
     def test_unknown_name_is_rejected(self):
         result = self.invoke("run", "../not-a-tool", "--version")
         self.assertEqual(result.returncode, 2)

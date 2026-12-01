@@ -1,29 +1,30 @@
 # Stronghold development memory
 
-Verified 2026-11-29 UTC. Public context; tool receipts are dated.
-Recheck branch, local presence and live PR state.
+Updated 2026-11-30 America/Detroit. Recheck branch, tool presence and live PR state.
 
 ## Current facts
 
 - Stronghold is a Python/Markdown preparation starter. Both classroom profiles
   remain disabled; assistant work uses explicit tasks.
+- [Scoped corrections](working-guide.md#scoped-correction-and-success-checks)
+  separate decisions, inferred preferences and temporary conditions; preserve
+  accepted features and distinguish saved instructions from actual use.
 - [Resource review](working-guide.md#resource-review-before-release) adds six
   domains, revision/evidence fields and unknowns to existing prompts. Its checker
   validates records; it does not automate a site audit or approval.
 - The [briefing](briefing.md) formats checked evidence as Now / Next / Blocked /
   Sources without account lookups or source writes.
-- The toolbox registry has 18 entries; Ruflo is pinned to 3.80.9. Hallmark and
-  Hermes have dated [adoption evidence](adoption.md); Hermes inference is
-  unconfigured. Run `python3 scripts/toolbox.py status` before relying on presence.
+- Toolbox: 18 entries; Ruflo 3.80.9; Hermes inference unconfigured. Check
+  [dated evidence](adoption.md) and actual presence before use.
 - [SkillSpector intake](adoption.md#skillspector-intake--november-28-2026) uses
   pinned v2.13.7 and strict static snapshot checks. Missing, failed, caveated or
   flagged scans stop promotion. It is not a universal install hook or sandbox.
 - [Agent workflow](agent-workflow.md) routes five teacher requests through two
   prompts, with proportionate draft, resource, prompt and intake checks.
-  ECC habits are selective; its original skill and plugin remain inactive.
-- The [working guide](working-guide.md) covers source preservation and the tested
-  public recovery fallback. Three retrieval trials found that the current index
-  plus original-source reads remains essential; smaller text is not token savings.
+  The ECC skill and plugin remain inactive.
+- The [working guide](working-guide.md) covers source preservation and tested public
+  recovery. Retrieval needs this index and original-source reads; text size is not
+  token savings.
 
 ## Retrieve only what this task needs
 
@@ -31,8 +32,7 @@ Recheck branch, local presence and live PR state.
 python3 scripts/recall.py "skill intake" --max-chars 2000
 ```
 
-Open cited sources; no-match does not prove absence. Recall searches approved
-public Markdown only.
+Open cited sources; no-match is not absence. Recall searches approved public Markdown.
 
 | Question | Authoritative source |
 | --- | --- |

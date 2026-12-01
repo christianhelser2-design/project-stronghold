@@ -21,6 +21,12 @@ draft does not require a scanner or a full release audit. Updating this project'
 own prompt is not third-party skill intake. When adding sourced knowledge, use
 the existing source workflow and reuse verified receipts where still current.
 
+Use [scoped correction and success checks](working-guide.md#scoped-correction-and-success-checks)
+within the chosen route. Apply explicit corrections in scope, preserve accepted
+features, recheck temporary conditions and map critical requirements to output
+evidence. Urgent work keeps the smallest usable authorized result first. Reuse the
+existing case; additional roles, trackers and blanket review gates are unnecessary.
+
 ## Route the teacher's request
 
 Use these five intents within the existing roles and two prompt paths. Answer the

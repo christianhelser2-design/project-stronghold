@@ -733,3 +733,67 @@ Next: retain the reviewed release archive and receipts, refresh derived retrieva
 after final source edits, and use the complete source-routing method on the next
 authorized task. Record only actually exposed usage metrics; do not invent model
 token savings or teacher observations.
+
+## Scoped correction learning — 2026-11-30 America/Detroit
+
+**Goal and owner:** the coordinator integrates correction learning into the
+existing working guide, operating route and two prompts. Explicit corrections
+apply within scope; inferred preferences remain candidates; temporary conditions
+need rechecking. Accepted useful features are preserved in their own scope.
+Observed failures remain separate from causal hypotheses, and critical
+requirements map to output evidence. Existing private records remain the place
+for real examples and operational source links.
+
+The procedure separates saved, loaded, executed and classroom-tested evidence,
+consolidates superseded rules with rollback, and requires a comparable baseline
+before improvement claims. Urgent tasks receive the smallest usable authorized
+result. No new standing agent profile, tracker, dependency, schedule or integration
+is added to this starter; existing privacy boundaries, disabled profiles and
+historical examples remain.
+
+**Actual local checks:** at candidate `caf856a`, starter validation,
+all 150 existing tests and the complete diff check passed. A fresh-context
+independent reviewer separately reran the validator and all 150 tests, inspected
+the complete six-file source diff and found no material source defect. Validation
+caught an initial over-budget index, shortened to 2,476 characters. Bounded recall
+returned the new section with source-line citations. No wording-mirror tests or
+replacement historical fixtures were added.
+
+**Actual output trial:** one separate worker produced 13 responses to wholly
+invented cases, with shared worker context disclosed. The cases cover immediate
+instructions, temporary conditions, conflicting section plans, missing visual
+transitions, format preservation, evidence/metric claims, existing review limits,
+exact specifications, family wording, a capacity-bound plan and a reviewer handoff.
+Two cases used the exact revised lesson-readiness and room-reset prompts with
+their existing fictional fixtures and supplied constraints.
+
+The lesson case supplied a 35-minute ordinary class, 20-minute fallback and
+same-goal access without paragraph reading or color discrimination. Its stock
+allocation remained within the invented supply counts. The room case fit a
+10-minute preparation limit and retained the temporary-condition recheck and
+no-transition-logging constraint. A fresh reviewer inspected actual outputs and
+source/input/output hashes. The final text requirements passed; visual matching,
+rendered pagination, physical access and classroom outcomes remain unverified.
+
+One lesson response initially used a host-calendar date without an explicit task
+timezone. After the coordinator supplied the user-facing clock omitted from the
+handoff, the worker preserved the original and made a date-only correction. A
+manifest description was also corrected to name each case's corresponding input
+file; input hashes were unchanged. These repairs remain in the evidence. This
+is not a claim of perfect first-pass performance or a measured improvement.
+
+Exact public prompt SHA-256 values:
+- Lesson readiness: `a80d464da2ad556d69ce4df5027b9c2de7dceab42bd519c724eb453131b9345f`.
+- Room reset: `3c94dcc274f5ee83557f9e5c2095666de04a8dab51f668914769f9134f4b811f`.
+
+The coordinating task retains raw trial/review evidence in its approved private
+record; no private source material or identifiers are copied here. The trials
+were direct assistant outputs, not a Ruflo runtime run or isolated/blinded model
+comparison. No comparable outcome baseline, teacher-time measurement or classroom
+test exists. Structural tests and saved prompts establish no account-wide
+integration or operating classroom service.
+
+**Next action:** use the saved procedure on the next authorized relevant task
+and retain observed outcomes in the existing record. Verify publication and hosted
+checks through their own receipts. Stop adding rules once the bounded acceptance
+checks pass; keep actual classroom and physical evidence separate.

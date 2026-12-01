@@ -33,6 +33,47 @@ public recall cannot search it. Do not copy private sources or their links here.
 These are session-maintenance instructions, not a scheduled background process
 or a promise that an unrelated chat automatically reads the files.
 
+### Scoped correction and success checks
+
+Before substantial work, identify the intended result and critical requirements.
+Map each requirement to its output location and observable check; reuse the
+existing task or resource review record. For an urgent request, deliver the
+smallest usable authorized result first, retaining material constraints and
+uncertainty; defer optional expansion rather than making a full audit a prerequisite.
+
+Apply an explicit correction immediately within its stated scope. A preference
+inferred from past examples remains a candidate, not a confirmed user decision.
+Distinguish enduring preferences, project/section requirements and temporary
+conditions. Give a temporary condition a recheck event or date; do not silently
+extend it to the next task. Resolve conflicts against instruction authority and
+the latest confirmed same-scope decision, preserving any material uncertainty.
+
+Learn from accepted work too: retain the specific useful feature the user
+accepted, its source/revision and applicable scope. Acceptance of one feature is
+not approval of every detail or a rule for unrelated work; silence is not success.
+Record an observed failure separately from a hypothesized cause. Check the cause
+before treating it as a fact or expanding a rule to prevent it.
+
+For a meaningful change, one coordinator updates the existing authorized record
+with source/revision, scope, correction or accepted feature, evidence, status,
+recheck condition, preventive check and affected instruction/output targets.
+Keep private examples and source links outside this repository. Consolidate
+duplicates and retire superseded rules with their rationale; preserve the prior
+version and a rollback path. Do not create a new registry or copy whole chats.
+
+Track persistence and use separately: **saved** requires a destination readback;
+**loaded** means the task actually consulted that version; **executed** requires
+an observed output; **classroom-tested** requires real classroom evidence. None
+of these states implies the next. Existing schedules and account settings change
+only through their own authorized, verified updates.
+
+Evaluate meaningful prompt revisions with actual invented outputs through the
+existing review route. Before claiming improvement, use a comparable baseline,
+the same task constraints and stated criteria; report the sample, denominator and
+observed result. Missing feedback stays unknown. Targets, structural checks and
+synthetic drafts do not establish fewer teacher corrections, time saved or
+classroom effectiveness. Record unavailable evidence rather than inventing a score.
+
 ### Recover the minimum operating path
 
 Keep an actual versioned source archive and its SHA-256 receipt in approved durable

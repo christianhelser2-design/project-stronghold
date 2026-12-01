@@ -32,6 +32,13 @@ a useful next action; otherwise produce the supported portion and name the gap.
 When several sections are supplied, retain each section's dated stopping point
 and next checkpoint separately. One section's progress is not evidence for another.
 
+Apply explicit corrections within their stated scope; inferred preferences remain
+candidates. Preserve the useful features actually accepted in a relevant example
+and recheck temporary conditions before reuse. Map essential requirements to the
+delivered steps and evidence using the [scoped correction checks](../docs/working-guide.md#scoped-correction-and-success-checks).
+For an urgent request, provide the smallest usable authorized plan or resource
+first and identify any material unchecked dependency.
+
 If the teacher asks for a public visual reference, standard or material fact, make
 one narrow, supervised public-source lookup. Search without class, student or school
 details; open the publisher's actual page, and record its URL and check date beside

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "case_id": "shape-creature",
+  "source": "examples/lesson.synthetic.json",
+  "baseline": "examples/lesson-readiness.draft.md",
+  "candidate": "examples/shape-creature.trial.md",
+  "requirements": {
+    "arrangements": 2,
+    "shapes_per_arrangement": 3,
+    "line_types_min": 2,
+    "student_choice": true
+  },
+  "timelines": {
+    "full": {
+      "target_minutes": 40,
+      "segments": [
+        {
+          "phase": "entry",
+          "minutes": 3
+        },
+        {
+          "phase": "demo",
+          "minutes": 6
+        },
+        {
+          "phase": "making",
+          "minutes": 21
+        },
+        {
+          "phase": "check",
+          "minutes": 5
+        },
+        {
+          "phase": "cleanup",
+          "minutes": 5
+        }
+      ]
+    },
+    "fallback": {
+      "target_minutes": 20,
+      "segments": [
+        {
+          "phase": "entry",
+          "minutes": 2
+        },
+        {
+          "phase": "demo",
+          "minutes": 4
+        },
+        {
+          "phase": "making",
+          "minutes": 9
+        },
+        {
+          "phase": "check",
+          "minutes": 2
+        },
+        {
+          "phase": "cleanup",
+          "minutes": 3
+        }
+      ]
+    }
+  },
+  "unverified": [
+    "actual visual rendering and projection",
+    "physical handout print and legibility",
+    "independent instructional review",
+    "student understanding and classroom use",
+    "actual supply inventory and standards alignment"
+  ]
+}

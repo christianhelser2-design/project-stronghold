@@ -32,6 +32,11 @@
 - For a requested briefing, follow `docs/briefing.md`: verify named sources,
   assemble a minimal snapshot outside this public checkout, and render all
   Now/Next/Blocked items with their citations. Recheck dated snapshots on use.
+- For consequential shared-resource or software releases, use the reusable
+  `skills/release-guardian/SKILL.md` checklist, existing resource review and
+  Guardian evidence gate. Use the education profile for school work; unknown
+  AI or vendor use stays in scope. Do not substitute a synthetic pass for an
+  actual artifact review or human authorization.
 - Before publishing, run `python3 scripts/validate.py` and
   `python3 -m unittest discover -s tests -v`, then inspect the complete staged diff.
 - Never echo suspected secrets in errors. Do not remove checks to make a failure

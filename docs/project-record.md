@@ -797,3 +797,8 @@ integration or operating classroom service.
 and retain observed outcomes in the existing record. Verify publication and hosted
 checks through their own receipts. Stop adding rules once the bounded acceptance
 checks pass; keep actual classroom and physical evidence separate.
+
+
+## Guardian release-evidence candidate — 2026-12-09
+
+The existing six-domain resource review is extended by the [release guardian skill](../skills/release-guardian/SKILL.md), a blocked synthetic checklist scaffold and a dependency-free evidence gate. Four bounded role designs reuse the existing review workflow; none is a provisioned worker. The scaffold defaults to education and AI overlays. A student/family audience cannot bypass education checks by selecting general. Local focused tests: 18 passed; the new audience regression failed before the fix and passed afterward. Hosted Validate starter run 48440181921 on `66313c5a1fc1b31dedb05b59116d4de68936263c` passed both existing validator and full unittest discovery. The comparison to main showed only the expected six files at that revision. This is a branch candidate, not a merged or deployed gate, site audit, legal certification or independent review. Keep real review data private. Next: review exact final diff and CI; require independent review and separate release authorization. Rollback via reviewed revert; preserve existing resource-review behavior.

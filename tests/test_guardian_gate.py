@@ -98,6 +98,14 @@ class GuardianTests(unittest.TestCase):
         self.assertIn('synthetic records cannot clear release',
                       guardian_blockers(x,'education',False,'fictional-1'))
 
+    def test_general_profile_cannot_bypass_student_or_family_checks(self):
+        for audience in ('student', 'family'):
+            with self.subTest(audience=audience):
+                x=record('general',False)
+                x['scope']['audience']=audience
+                self.assertIn('education profile required for student or family audience',
+                              guardian_blockers(x,'general',False,'fictional-1'))
+
     def test_general_profile_does_not_assert_school_law(self):
         codes = {code for code, _, _ in required_checks('general', False)}
         self.assertNotIn('education-ferpa',codes)

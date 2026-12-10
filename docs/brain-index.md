@@ -1,6 +1,6 @@
 # Stronghold development memory
 
-Updated 2026-11-30 America/Detroit. Recheck branch, tool presence and live PR state.
+Updated 2026-12-09 America/Detroit. Recheck branch and live PR.
 
 ## Current facts
 
@@ -11,7 +11,7 @@ Updated 2026-11-30 America/Detroit. Recheck branch, tool presence and live PR st
   accepted features and distinguish saved instructions from actual use.
 - [Resource review](working-guide.md#resource-review-before-release) adds six
   domains, revision/evidence fields and unknowns to existing prompts. Its checker
-  validates records; it does not automate a site audit or approval.
+  validates records, not sites or approval. [Guardian candidate](../skills/release-guardian/SKILL.md) adds explicit evidence checks; not merged.
 - The [briefing](briefing.md) formats checked evidence as Now / Next / Blocked /
   Sources without account lookups or source writes.
 - Toolbox: 18 entries; Ruflo 3.80.9; Hermes inference unconfigured. Check
@@ -21,7 +21,7 @@ Updated 2026-11-30 America/Detroit. Recheck branch, tool presence and live PR st
   flagged scans stop promotion. It is not a universal install hook or sandbox.
 - [Agent workflow](agent-workflow.md) routes five teacher requests through two
   prompts, with proportionate draft, resource, prompt and intake checks.
-  The ECC skill and plugin remain inactive.
+  ECC remains inactive.
 - The [working guide](working-guide.md) covers source preservation and tested public
   recovery. Retrieval needs this index and original-source reads; text size is not
   token savings.
@@ -32,7 +32,7 @@ Updated 2026-11-30 America/Detroit. Recheck branch, tool presence and live PR st
 python3 scripts/recall.py "skill intake" --max-chars 2000
 ```
 
-Open cited sources; no-match is not absence. Recall searches approved public Markdown.
+Open cited sources; no-match is not absence.
 
 | Question | Authoritative source |
 | --- | --- |

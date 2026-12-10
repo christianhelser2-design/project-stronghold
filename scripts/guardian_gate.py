@@ -54,6 +54,8 @@ def guardian_blockers(record, profile, ai_used, expected_revision):
     """Check an existing validated review record without reading evidence URLs."""
     required = required_checks(profile, ai_used)
     blockers = []
+    if profile == 'general' and record.get('scope', {}).get('audience') in ('student', 'family'):
+        blockers.append('education profile required for student or family audience')
     if record.get('synthetic') is not False:
         blockers.append('synthetic records cannot clear release')
     if record.get('scope', {}).get('revision') != expected_revision:

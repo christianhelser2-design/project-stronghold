@@ -90,6 +90,12 @@ class MeasurementTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             evaluate_anchors(sample)
 
+    def test_recorded_sample_output_matches_generated_fixture(self):
+        root = pathlib.Path(__file__).resolve().parents[1] / "examples"
+        fixture = json.loads((root / "visual_accuracy.synthetic.json").read_text())
+        recorded = json.loads((root / "visual_accuracy.sample-output.json").read_text())
+        self.assertEqual(review_fixture(fixture), recorded)
+
     def test_outside_approved_region_detects_changes(self):
         # 4 x 2 RGB pixels; only x=2 of y=0 may change.
         before = bytes([10]*24)

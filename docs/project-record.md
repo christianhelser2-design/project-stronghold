@@ -806,7 +806,7 @@ activated. Existing teaching prompts, disabled profiles and privacy rules remain
 
 **Actual public synthetic sample:** invented ruler anchors yield FAIL when an
 illustrated 3-inch span contradicts a 4-inch written specification, and PASS when
-the corrected span matches 4 inches using the same 0.2-inch tolerance. All nine
+the corrected span matches 4 inches using the same 0.2-inch tolerance. All ten
 candidate unit tests passed locally under Python 3.13, and the sample JSON
 matched the recorded output. This is **synthetic test evidence**, not a measured
 change in classroom accuracy or teacher time.

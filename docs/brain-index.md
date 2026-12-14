@@ -1,6 +1,6 @@
 # Stronghold development memory
 
-Updated 2026-11-30 America/Detroit. Recheck branch, tool presence and live PR state.
+Updated 2026-12-14 America/Detroit. Recheck branch, tool presence and live PR state.
 
 ## Current facts
 
@@ -19,8 +19,8 @@ Updated 2026-11-30 America/Detroit. Recheck branch, tool presence and live PR st
 - [SkillSpector intake](adoption.md#skillspector-intake--november-28-2026) uses
   pinned v2.13.7 and strict static snapshot checks. Missing, failed, caveated or
   flagged scans stop promotion. It is not a universal install hook or sandbox.
-- [Agent workflow](agent-workflow.md) routes five teacher requests through two
-  prompts, with proportionate draft, resource, prompt and intake checks.
+- [Agent workflow](agent-workflow.md) routes five intents through two prompts.
+  Host tool/motion pointers await PR review; see the [receipt](project-record.md).
   The ECC skill and plugin remain inactive.
 - The [working guide](working-guide.md) covers source preservation and tested public
   recovery. Retrieval needs this index and original-source reads; text size is not

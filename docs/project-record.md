@@ -797,3 +797,43 @@ integration or operating classroom service.
 and retain observed outcomes in the existing record. Verify publication and hosted
 checks through their own receipts. Stop adding rules once the bounded acceptance
 checks pass; keep actual classroom and physical evidence separate.
+
+## Connected tool and motion routing — 2026-12-14 America/Detroit
+
+**Goal and owner:** the coordinator connects the public starter's existing
+instruction routes to task-appropriate Stronghold skills in an authorized
+assistant host. This bounded first-party documentation change starts from public
+commit `2c0527fc9c28b3aba1ee7c7f1b8fb2662852cbdc`.
+
+The workflow now asks the host to resolve its installed coordination skill and,
+for classroom animation or step video, its animation skill. The existing
+lesson-readiness prompt links directly to that route. Host availability, access
+and current private operating guidance remain task-specific; no private content
+or identifiers are copied here. The manual prompt route remains usable when a
+host capability is missing. No third-party package, SDK, account connection,
+telemetry or schedule is added, and classroom profiles remain disabled.
+
+**Acceptance:** the existing entry instructions and standalone lesson prompt
+must reach the new route, preserve classroom and review requirements, retain a
+usable missing-capability fallback, and make no execution or readiness claim
+from saved instructions. These conditions were set before implementation.
+
+**Status and local checks:** branch-stage change. Under Python 3.12.16, the public
+validator and all 150 existing tests passed. The complete staged diff and its
+filenames were inspected, and the whitespace check passed. Bounded recall
+returned the workflow and lesson-prompt pointers; the index is 2,486 characters.
+A fresh-context reviewer inspected the four changed files and found no material
+source defect. This review is separate from provider access or output execution.
+
+The operative source SHA-256 values are:
+
+- Workflow: `8118537849a422c6db6b501c1f54b9fe2b08f2a7facc8d6488ec57d0258e0b39`.
+- Lesson prompt: `ce060a9b5854e9dad06672e4ac7762113768f44e316692f85889a688b92b8aae`.
+
+No provider runtime, generated media, device, physical-material or classroom trial
+is claimed by this pointer. An arbitrary assistant receiving a pasted prompt is
+not guaranteed to resolve repository links or have these host skills installed.
+
+**Next action:** complete review and hosted verification through a draft pull
+request. The live PR receipt determines publication and hosted status; this entry
+does not assert a merge or account-wide activation.

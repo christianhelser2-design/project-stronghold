@@ -27,6 +27,27 @@ features, recheck temporary conditions and map critical requirements to output
 evidence. Urgent work keeps the smallest usable authorized result first. Reuse the
 existing case; additional roles, trackers and blanket review gates are unnecessary.
 
+## Connected tools and classroom motion
+
+When this starter is used in an authorized assistant host, consult the installed
+`stronghold-team-coordination` skill for task-specific tool selection. For a
+classroom animation or step video, also consult `stronghold-classroom-animation`.
+Resolve skill locations and callable capabilities from the current host; this
+repository does not install or configure them.
+
+Use the relevant connected research, code, media or analytics capability within
+the task's existing authorization and verified access. Retrieve current operating
+guidance from the approved private workspace without copying private contents or
+identifiers here. Existing approval, privacy, rights and resource-review gates
+still apply; selecting a tool does not activate accounts, telemetry or schedules.
+
+Keep the verified lesson and section checkpoint, student choice, practice,
+checks, access supports, materials, cleanup and re-entry. Motion needs matching
+stills and readable steps, teacher-controlled pacing and a static or reduced-motion
+alternative, with the animation skill's final-artifact review. When a required
+host skill, tool or source is unavailable, use the supported public manual route
+and state the unresolved dependency; do not claim execution or classroom readiness.
+
 ## Route the teacher's request
 
 Use these five intents within the existing roles and two prompt paths. Answer the

@@ -20,6 +20,7 @@ capacity; use the smallest output that completes the request.
   target, artistic choice and applicable access supports; include cleanup and
   re-entry only where the resource needs them. Apply the resource
   review below to the exact final artifact.
+  For animation or step video, follow [connected tools and classroom motion](../docs/agent-workflow.md#connected-tools-and-classroom-motion).
 
 ## Inputs and source boundaries
 

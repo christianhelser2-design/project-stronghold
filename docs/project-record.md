@@ -796,4 +796,32 @@ integration or operating classroom service.
 **Next action:** use the saved procedure on the next authorized relevant task
 and retain observed outcomes in the existing record. Verify publication and hosted
 checks through their own receipts. Stop adding rules once the bounded acceptance
-checks pass; keep actual classroom and physical evidence separate.\n\n## Visual accuracy regression — 2026-12-13 America/Detroit\n\n**Scope:** a small reviewer-anchored ruler/photo consistency check and\nPDF-scope preservation test. No new agent, service, subscription or runtime was\nactivated. Existing teaching prompts, disabled profiles and privacy rules remain.\n\n**Actual public synthetic sample:** invented ruler anchors yield FAIL when an\nillustrated 3-inch span contradicts a 4-inch written specification, and PASS when\nthe corrected span matches 4 inches using the same 0.2-inch tolerance. All seven\ncandidate unit tests passed locally under Python 3.13, and the sample JSON\nmatched the recorded output. This is **synthetic test evidence**, not a measured\nchange in classroom accuracy or teacher time.\n\nThe optional private PDF-pair flow checks extracted text and exact rendered pixels\noutside the allowed edit; a green-object detector works only inside a\nreviewer-selected crop. A reviewer must verify ruler labels/anchors. Missing\nverification yields UNVERIFIED, not an automatic visual approval. Real teaching\nfiles, screenshots and anchor manifests remain outside the public checkout.\n\n**Release evidence:** GitHub's existing validator and full starter suite must run\non the proposed pull request. Publication in a review branch is not a merged\nrelease; check the complete diff and CI before approving a merge. Physical cut\nmeasurements, print legibility and classroom outcomes remain unverified.\n\n**Owner and next action:** coordinator to inspect hosted checks and the PR diff;\nChris to decide whether to merge after review. Run a real-ruler material sample\nseparately before classroom batch cutting.\n
+checks pass; keep actual classroom and physical evidence separate.
+
+## Visual accuracy regression — 2026-12-13 America/Detroit
+
+**Scope:** a small reviewer-anchored ruler/photo consistency check and
+PDF-scope preservation test. No new agent, service, subscription or runtime was
+activated. Existing teaching prompts, disabled profiles and privacy rules remain.
+
+**Actual public synthetic sample:** invented ruler anchors yield FAIL when an
+illustrated 3-inch span contradicts a 4-inch written specification, and PASS when
+the corrected span matches 4 inches using the same 0.2-inch tolerance. All seven
+candidate unit tests passed locally under Python 3.13, and the sample JSON
+matched the recorded output. This is **synthetic test evidence**, not a measured
+change in classroom accuracy or teacher time.
+
+The optional private PDF-pair flow checks extracted text and exact rendered pixels
+outside the allowed edit; a green-object detector works only inside a
+reviewer-selected crop. A reviewer must verify ruler labels/anchors. Missing
+verification yields UNVERIFIED, not an automatic visual approval. Real teaching
+files, screenshots and anchor manifests remain outside the public checkout.
+
+**Release evidence:** GitHub's existing validator and full starter suite must run
+on the proposed pull request. Publication in a review branch is not a merged
+release; check the complete diff and CI before approving a merge. Physical cut
+measurements, print legibility and classroom outcomes remain unverified.
+
+**Owner and next action:** coordinator to inspect hosted checks and the PR diff;
+Chris to decide whether to merge after review. Run a real-ruler material sample
+separately before classroom batch cutting.

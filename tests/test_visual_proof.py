@@ -73,6 +73,11 @@ class ProofTests(unittest.TestCase):
         self.assertIn('object',svg)
         self.assertNotIn('<script',svg)
 
+    def test_collapsible_evidence_wraps_on_narrow_screens(self):
+        b=evaluate_anchors(GOOD['before']);a=evaluate_anchors(GOOD['after'])
+        doc=build_report(GOOD,{'before':b,'after':a})
+        self.assertIn('pre{white-space:pre-wrap',doc)
+
     def test_print_proof_defaults_to_us_letter(self):
         b=evaluate_anchors(GOOD['before']);a=evaluate_anchors(GOOD['after'])
         doc=build_report(GOOD,{'before':b,'after':a})

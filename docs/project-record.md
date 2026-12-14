@@ -825,3 +825,39 @@ measurements, print legibility and classroom outcomes remain unverified.
 **Owner and next action:** coordinator to inspect hosted checks and the PR diff;
 Chris to decide whether to merge after review. Run a real-ruler material sample
 separately before classroom batch cutting.
+
+## Offline Visual Proof adoption pilot — 2026-12-13 America/Detroit
+
+**Owner and scope:** the existing QA coordinator extends the visual-accuracy
+review path with one optional, local HTML comparison sheet. No new agent, memory
+store, account integration or scheduled worker is created.
+
+**Implementation:** `scripts/visual_proof.py` compares the existing verified ruler
+anchors and adds before/after visuals, measured lengths, PDF-preservation status,
+a printable one-inch CSS bar, and explicit human/physical review boundaries.
+Synthetic reports require only Python stdlib; a private PDF comparison needs
+locally supplied PyMuPDF. Reports contain embedded pictures and remain private.
+A refused or incomplete page-text check, nonpassing overall audit, unverified
+anchors or missing PDF-preservation result blocks review-ready status.
+
+**Executed local checks:** eleven new synthetic Visual Proof regressions plus the
+ten existing visual-accuracy checks passed (21/21 focused). Red/green test
+reproductions caught two fail-open status cases and the incorrect default print
+paper. The invented 3-inch/4-inch fixture produced FAIL/PASS measurements but
+a BLOCKED release status because no PDF preservation was checked. A separate
+local original/candidate PDF review (private files, not published here) reproduced
+one mismatch, a corrected match and 14 unchanged pages. Its rendered HTML
+proof sheet and US Letter export were visually inspected. It did not establish
+physical ruler calibration, printer scaling or a classroom outcome.
+
+**Candidate programs:** upstream Betterleaks, axe-core/Playwright and Skillland
+were reviewed for bounded follow-on experiments; none was installed, connected,
+executed on account data, granted network access, or represented as a working
+runtime in this update. Third-party security/permission intake and a synthetic
+red/green output are required before promotion. Existing SkillSpector remains
+the intake gate; Skillland's structural grades would not replace it.
+
+**Approval boundary:** this work is on the existing review PR only, not merged.
+Read the exact diff and hosted full-suite result after the new revision. Preserve
+the accepted two teaching prompts and existing disabled profiles. Do not add
+private artifacts, student details or real reviewer anchors to this public repo.

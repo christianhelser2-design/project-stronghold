@@ -89,7 +89,7 @@ trial. Review the diff **before** pushing: a public CI failure is already public
 
 For a photo, ruler or size label that may not match the instructions, use the
 [visual accuracy gate](docs/visual-accuracy.md). A zero-dependency synthetic trial
-and seven regression checks are included; optional real-PDF comparison is local
+and scoped regression checks are included; optional real-PDF comparison is local
 and requires separately installed PyMuPDF. Keep actual classroom PDFs and reviewer
 anchors outside this public repository.
 

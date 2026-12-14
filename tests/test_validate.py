@@ -76,6 +76,32 @@ class ValidationTests(unittest.TestCase):
         self.write(path, json.dumps(data))
         self.assert_rejected("invalid resource review contract")
 
+    def test_visual_accuracy_fixture_requires_reviewed_ruler(self):
+        path = "examples/visual_accuracy.synthetic.json"
+        data = json.loads((self.root / path).read_text())
+        data["before"]["reviewer_verified_ruler_marks"] = False
+        self.write(path, json.dumps(data))
+        self.assert_rejected("invalid visual accuracy synthetic contract")
+
+    def test_visual_accuracy_sample_output_rejects_wrong_length(self):
+        path = "examples/visual_accuracy.sample-output.json"
+        data = json.loads((self.root / path).read_text())
+        data["after"]["measured_inches"] = 99
+        self.write(path, json.dumps(data))
+        self.assert_rejected("invalid visual accuracy sample output")
+
+    def test_visual_accuracy_fixture_rejects_extra_fields(self):
+        path = "examples/visual_accuracy.synthetic.json"
+        data = json.loads((self.root / path).read_text())
+        data["before"]["unreviewed_extra"] = True
+        self.write(path, json.dumps(data))
+        self.assert_rejected("invalid visual accuracy synthetic contract")
+
+    def test_other_visual_accuracy_json_stays_unsupported(self):
+        text = (self.root / "examples/visual_accuracy.synthetic.json").read_text()
+        self.write("examples/visual_accuracy.other.json", text)
+        self.assert_rejected("unsupported JSON contract")
+
     def test_malformed_json_fails(self):
         self.write("examples/lesson.synthetic.json", "{")
         self.assert_rejected("invalid JSON")

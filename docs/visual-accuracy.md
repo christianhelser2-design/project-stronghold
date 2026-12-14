@@ -5,7 +5,7 @@
 ## Four small gates
 
 1. **Written specification.** Write down expected dimension, units, tolerance and the exact step/page. Verify the source instruction before changing a drawing.
-2. **Visual scale.** A reviewer locates the ruler's *visible* zero and one-inch marks, checks label direction and evenly spaced ticks, and selects the object region. The checker measures the object's color-selected length relative to those marks. Missing or unverified ruler anchors means `UNVERIFIED`, never `PASS`.
+2. **Visual scale.** A reviewer locates the ruler's *visible* zero and one-inch marks, checks label direction and evenly spaced ticks, and selects the object region. The checker measures the object's color-selected length relative to those marks. Missing or unverified ruler anchors means `UNVERIFIED`, never `PASS`. Invalid numeric anchors, including NaN or infinity, are rejected instead of silently passing.
 3. **Scope preservation.** Render *every* page of old and candidate PDFs identically. Require unchanged text and no changed pixels outside the explicitly allowed page/photo rectangle. A passing same-text check alone is not sufficient.
 4. **Final rendered review.** Compare the corrected page at typical screen/print size, verify captions and object ends, test print legibility, and record the remaining physical-scale uncertainty. Teacher approval is required before distributing a new version or publishing repository changes.
 

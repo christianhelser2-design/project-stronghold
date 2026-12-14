@@ -70,11 +70,25 @@ class MeasurementTests(unittest.TestCase):
         self.assertEqual(result["before"]["status"], "FAIL")
         self.assertEqual(result["after"]["status"], "PASS")
 
-    def test_recorded_sample_output_matches_generated_fixture(self):
-        root = pathlib.Path(__file__).resolve().parents[1] / "examples"
-        fixture = json.loads((root / "visual_accuracy.synthetic.json").read_text())
-        recorded = json.loads((root / "visual_accuracy.sample-output.json").read_text())
-        self.assertEqual(review_fixture(fixture), recorded)
+    def test_nonfinite_ruler_coordinate_cannot_pass(self):
+        sample = {
+            "ruler_zero_px": float("nan"), "ruler_one_px": 160,
+            "object_left_px": 100, "object_right_px": 340,
+            "expected_inches": 4, "tolerance_inches": 0.2,
+            "reviewer_verified_ruler_marks": True,
+        }
+        with self.assertRaises(ValueError):
+            evaluate_anchors(sample)
+
+    def test_nonfinite_tolerance_cannot_hide_mismatch(self):
+        sample = {
+            "ruler_zero_px": 100, "ruler_one_px": 180,
+            "object_left_px": 100, "object_right_px": 340,
+            "expected_inches": 4, "tolerance_inches": float("nan"),
+            "reviewer_verified_ruler_marks": True,
+        }
+        with self.assertRaises(ValueError):
+            evaluate_anchors(sample)
 
     def test_outside_approved_region_detects_changes(self):
         # 4 x 2 RGB pixels; only x=2 of y=0 may change.

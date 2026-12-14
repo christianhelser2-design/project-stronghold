@@ -11,6 +11,7 @@ Neither check proves a physical object's dimensions or a real ruler's calibratio
 import argparse
 import hashlib
 import json
+import math
 import pathlib
 import sys
 from typing import Any
@@ -26,6 +27,8 @@ def evaluate_anchors(case: dict[str, Any]) -> dict[str, Any]:
         if key not in case:
             raise ValueError(f"missing required geometry field: {key}")
     x0, x1, left, right, expected, tolerance = (float(case[k]) for k in required)
+    if not all(math.isfinite(value) for value in (x0, x1, left, right, expected, tolerance)):
+        raise ValueError("ruler and measurement values must be finite")
     if x1 <= x0:
         raise ValueError("ruler one-inch tick must be right of zero-inch tick")
     if right <= left:

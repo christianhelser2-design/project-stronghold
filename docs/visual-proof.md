@@ -9,6 +9,18 @@
 - One-inch CSS print check bar, plus explicit **physical print-scale and material checks not done** labels. Printing the bar does not prove the diagram or object is to scale.
 - Offline single-file HTML. No external requests, fonts or scripts. It uses native browser `details` for evidence; the result is **never auto-approved for classroom distribution**.
 
+## Review a correction
+
+Use Original and Correction to switch views in place. The checklist flags
+missing phrases, changed text pages and unexpected pixel counts by page at
+2× rendering. A signed length adjustment refers to the illustration. Verify
+ruler marks first. This detector is limited to a selected green object.
+
+For automated callers, put `--strict` before `pdf-pair` or `fixture` to
+return code 1 when the saved report is blocked. Code 2 indicates an input
+or execution error. Without this flag, a written report returns 0 even when
+blocked. Use a separate output path to preserve inputs.
+
 ## Reproduce with invented input (no extra packages)
 
 ```bash

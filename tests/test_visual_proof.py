@@ -3,7 +3,7 @@ import pathlib
 import io
 import json
 import tempfile
-from contextlib import redirect_stdout
+from contextlib import redirect_stdout, redirect_stderr
 import sys
 import unittest
 
@@ -28,6 +28,36 @@ GOOD = {
 
 
 class ProofTests(unittest.TestCase):
+    def test_actionable_report_escapes_captions_and_identifies_pages(self):
+        data = review_fixture(GOOD)
+        data['after'] = evaluate_anchors(GOOD['before'])
+        data['preservation'] = {'status': 'FAIL', 'outside_pixels_by_page': {'2': 100},
+                                'text_changed_pages': [3]}
+        data['page_text_contract'] = {'status': 'FAIL', 'missing_phrases': ['<draft>']}
+        html = build_report(GOOD, data)
+        for expected in ('+1 in', 'Page 2 — restore 100', 'Page 3 — restore the original',
+                         '&lt;draft&gt;', 'Switch views in place', 'id="old"', 'id="new"'):
+            self.assertIn(expected, html)
+        self.assertNotIn('<draft>', html)
+
+    def test_no_length_advice_with_unverified_marks(self):
+        data = review_fixture(GOOD)
+        data['after'] = evaluate_anchors(dict(GOOD['before'], reviewer_verified_ruler_marks=False))
+        html = build_report(GOOD, data)
+        self.assertIn('verify the zero', html)
+        self.assertNotIn('Adjust the pictured length', html)
+
+    def test_strict_writes_blocked_report_and_protects_source(self):
+        with tempfile.TemporaryDirectory() as td, redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+            source = pathlib.Path(td) / 'case.json'
+            source.write_text(json.dumps(GOOD))
+            out = pathlib.Path(td) / 'proof.html'
+            args = ['--strict', 'fixture', str(source), '--out']
+            self.assertEqual(main(args + [str(out)]), 1)
+            self.assertIn('BLOCKED', out.read_text())
+            self.assertEqual(main(args + [str(source)]), 2)
+            self.assertEqual(json.loads(source.read_text()), GOOD)
+
     def test_missing_verdicts_block_otherwise_complete_report(self):
         results = dict(review_fixture(GOOD), preservation={'status': 'PASS'},
                        page_text_contract={'status': 'PASS', 'required_phrases': ['4 in']},

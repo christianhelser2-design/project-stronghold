@@ -45,6 +45,15 @@ summary{font-weight:750;cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:an
   margin-left:9px;vertical-align:middle;position:relative;height:14px}
 .cal:before,.cal:after{content:'';position:absolute;bottom:-8px;height:14px;border-left:2px solid #263d40}
 .cal:before{left:0}.cal:after{right:0}.review{font-size:.9rem;line-height:1.7}
+.actions{background:white;border-left:5px solid #397569;padding:14px 20px;margin-top:16px}
+.actions ol{margin:0;padding-left:20px}.actions li{margin:5px 0}
+main{overflow-wrap:anywhere}.compare{min-inline-size:0;background:white;padding:16px;border-radius:16px}
+.compare label{display:inline-block;padding:10px 14px;cursor:pointer;border-radius:10px}
+.compare input:checked+label{background:#215246;color:white}
+.compare input:focus-visible+label{outline:3px solid #b45f13}
+.compare .visual{display:none;margin-top:10px}
+#old:checked~.original,#new:checked~.candidate{display:flex}
+@media print{.compare{display:none}}
 @media(max-width:620px){.grid,.facts{grid-template-columns:1fr}main{padding:20px 12px 40px}}
 @page{size:letter;margin:.4in}
 @media print{main{max-width:none;padding:0}.card,.fact{break-inside:avoid;box-shadow:none}
@@ -112,6 +121,45 @@ def _image_or_diagram(case: dict, which: str, images: dict[str, str]) -> str:
     return render_schematic(case[which],which)
 
 
+def next_steps(results: dict) -> list[str]:
+    """Translate audit evidence into specific checks without granting approval."""
+    if audit_outcome(results) == 'READY FOR HUMAN REVIEW':
+        return ['Compare the caption and ruler in both views. Print at 100% and check a real sample.']
+    steps = []
+    for key, label in [('before', 'Original'), ('after', 'Correction')]:
+        if results[key]['status'] == 'UNVERIFIED':
+            steps.append(f'{label} — verify the zero and one-inch ruler marks.')
+    if results['before']['status'] == 'PASS':
+        steps.append('Check the original file and crop. The reported defect was not reproduced.')
+    item = results['after']
+    if item["status"] == "FAIL" and 'zero_mark_misalignment' in item['reasons']:
+        steps.append(f"Align the left edge to zero. Offset is {item['zero_offset_inches']:+g} in.")
+    if item["status"] == "FAIL" and 'measurement_mismatch' in item['reasons']:
+        delta = item['expected_inches'] - item['measured_inches']
+        steps.append(f"Adjust the pictured length by {delta:+g} in to reach the target."
+                     if delta else 'Check the unrounded length against tolerance.')
+    if 'preservation' not in results:
+        steps.append('Run the original and revised PDFs together to check captions and other pages.')
+        return steps
+    proof = results['preservation']
+    for page, count in proof.get('outside_pixels_by_page', {}).items():
+        steps.append(f'Page {page} — restore {count:,} changed pixels outside the approved area.')
+    for page in proof.get('text_changed_pages', []):
+        steps.append(f'Page {page} — restore the original wording or text order.')
+    if proof.get('reason') == 'page_count_changed':
+        steps.append('Restore the original page count and order.')
+    elif proof.get('reason') == 'page_geometry_changed':
+        steps.append(f"Page {proof['page']} — restore the original page dimensions.")
+    elif proof.get('changed_pages') == []:
+        steps.append('No visible change detected. Confirm the revised PDF and target page.')
+    contract = results.get('page_text_contract') or {}
+    for phrase in contract.get('missing_phrases', []):
+        steps.append(f'Check the missing caption on the target page — “{phrase}”.')
+    if not contract or not results.get('overall'):
+        steps.append('Repeat the PDF audit to obtain all required verdicts.')
+    return steps or ['Review the failed checks in the evidence below.']
+
+
 def build_report(case: dict, results: dict, images: dict[str,str] | None=None) -> str:
     """Build a standalone offline report with an explicit human approval boundary."""
     imgs = images or {}
@@ -119,6 +167,8 @@ def build_report(case: dict, results: dict, images: dict[str,str] | None=None) -
     preservation=results.get('preservation',{'status':'NOT CHECKED'})
     outcome=audit_outcome(results)
     safe_json=_safe(json.dumps(results,indent=2,ensure_ascii=True))
+    actions = ''.join(f'<li>{_safe(step)}</li>' for step in next_steps(results))
+    views = {tag: _image_or_diagram(case, tag, imgs) for tag in ('before', 'after')}
     panels=[]
     for tag,label in [('before','BEFORE / KNOWN DEFECT'),('after','AFTER / CORRECTION CANDIDATE')]:
         item=results[tag]
@@ -129,7 +179,7 @@ def build_report(case: dict, results: dict, images: dict[str,str] | None=None) -
 <h2>{_safe(item['status'])} · Ruler-to-picture consistency</h2>
 <div class="measure {cls}">{item['measured_inches']:.3f} in <small>· target {item['expected_inches']:g} in</small></div>
 <p class="small">{_safe(reasons)}. Tolerance ±{item['tolerance_inches']:g} in.</p></div>
-<div class="visual">{_image_or_diagram(case,tag,imgs)}</div></section>''')
+<div class="visual">{views[tag]}</div></section>''')
     summary=f'<span class="status {"blocked" if outcome=="BLOCKED" else ""}">{_safe(outcome)}</span>'
     preservation_status=_safe(preservation.get('status','NOT CHECKED'))
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8" />
@@ -138,7 +188,14 @@ def build_report(case: dict, results: dict, images: dict[str,str] | None=None) -
 <title>Stronghold · Visual Proof</title><style>{CSS}</style></head><body><main>
 <p class="eyebrow">Project Stronghold / visual quality</p><h1>See the mismatch. Keep the lesson.</h1>
 <p class="lead">Case: <strong>{_safe(case.get('case','local visual review'))}</strong>. Compare picture measurements against the written requirement. The final approval is a teacher decision, not an algorithm.</p>
-{summary}<div class="grid">{''.join(panels)}</div>
+{summary}
+<section class="actions"><h2>What to check next</h2><ol>{actions}</ol></section>
+<div class="grid">{''.join(panels)}</div>
+<fieldset class="compare"><legend>Switch views in place</legend>
+<input type="radio" id="old" name="view" checked /><label for="old">Original</label>
+<input type="radio" id="new" name="view" /><label for="new">Correction</label>
+<div class="visual original">{views['before']}</div>
+<div class="visual candidate">{views['after']}</div></fieldset>
 <section aria-label="Review summary"><div class="facts">
 <div class="fact"><b>Text + other pages preserved</b><span>{preservation_status}</span></div>
 <div class="fact"><b>Actual paper print scale</b><span>NOT CHECKED</span></div>
@@ -165,6 +222,7 @@ def _render_pdf_crops(before_pdf: str,after_pdf:str,config:dict) -> dict[str,str
 
 def main(argv:list[str]|None=None)->int:
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--strict', action='store_true', help='Return 1 for a generated but blocked report')
     sub=parser.add_subparsers(dest='command',required=True)
     fixture=sub.add_parser('fixture',help='Invented data only; no PDF or external dependency')
     fixture.add_argument('manifest')
@@ -175,6 +233,11 @@ def main(argv:list[str]|None=None)->int:
     pdf.add_argument('--out',required=True)
     args=parser.parse_args(argv)
     try:
+        inputs = [args.manifest] if args.command == 'fixture' else [args.before, args.after, args.review_json]
+        dest = Path(args.out)
+        if any(dest.resolve() == Path(src).resolve() or
+               (dest.exists() and dest.samefile(src)) for src in inputs):
+            raise ValueError('Report output would overwrite an input')
         if args.command=='fixture':
             cfg=json.loads(Path(args.manifest).read_text(encoding='utf-8'))
             results=review_fixture(cfg)
@@ -187,14 +250,13 @@ def main(argv:list[str]|None=None)->int:
                 raise ValueError('PDF audit did not produce comparable geometry')
             images=_render_pdf_crops(args.before,args.after,cfg)
         report=build_report(cfg,results,images)
-        dest=Path(args.out)
         dest.parent.mkdir(parents=True,exist_ok=True)
         dest.write_text(report,encoding='utf-8')
         status = audit_outcome(results)
         print(json.dumps({'report':str(dest),'status':status,
                           'note':'human review and physical scale still required'}))
-        return 0
-    except (ValueError,FileNotFoundError,KeyError,ImportError,TypeError,json.JSONDecodeError) as exc:
+        return 1 if args.strict and status == 'BLOCKED' else 0
+    except (ValueError,OSError,KeyError,ImportError,TypeError,json.JSONDecodeError) as exc:
         print(json.dumps({'status':'ERROR','error':str(exc)}),file=sys.stderr)
         return 2
 

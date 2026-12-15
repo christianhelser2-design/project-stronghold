@@ -876,3 +876,13 @@ and blocked a missing phrase and an unrelated second-page edit separately.
 
 The QA coordinator checks hosted validation on the new commit. Merge awaits
 owner review. Physical print scale and classroom use remain unverified.
+
+## Visual Proof correction guidance — 2026-12-15
+
+The QA coordinator added in-place comparison, page-specific correction advice,
+source overwrite protection and optional strict exit codes. Fixed page counts
+being mixed with pixel counts. All 28 focused tests passed. A temporary fictional
+two-page trial accepted a corrected strip for human review, counted exactly
+100 changed pixels on page two and blocked an additional half-inch shortfall.
+Browser preview was unavailable. Check mobile layout and interaction before
+rollout. Owner approval is still required for merge.

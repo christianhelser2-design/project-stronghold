@@ -146,25 +146,33 @@ def _pdf_preservation(before: Any, after: Any, pnum: int, rect_pdf: list[float],
         return {"status":"FAIL", "reason":"page_count_changed", "before_pages":len(before),"after_pages":len(after)}
     changed_pages=[]
     unauthorized=0
-    text_equal=True
+    text_pages = []
+    outside = {}
     for ix in range(len(before)):
         a,b=before[ix],after[ix]
         if a.get_text() != b.get_text():
-            text_equal=False
+            text_pages.append(ix + 1)
         pa=a.get_pixmap(matrix=fitz.Matrix(scale,scale),alpha=False,colorspace=fitz.csRGB)
         pb=b.get_pixmap(matrix=fitz.Matrix(scale,scale),alpha=False,colorspace=fitz.csRGB)
-        if pa.width!=pb.width or pa.height!=pb.height:
+        if a.rect != b.rect or pa.width!=pb.width or pa.height!=pb.height:
             return {"status":"FAIL","reason":"page_geometry_changed","page":ix+1}
         if hashlib.sha256(pa.samples).digest()==hashlib.sha256(pb.samples).digest():
             continue
         changed_pages.append(ix+1)
         if ix != pnum-1:
-            unauthorized+=1  # Any change on non-target page is not approved.
+            # Count pixels, not pages. A whole-page edit has no allowed region.
+            raw_a, raw_b = pa.samples, pb.samples
+            count = sum(raw_a[i:i+3] != raw_b[i:i+3] for i in range(0, len(raw_a), 3))
         else:
-            r=[int(v*scale) for v in rect_pdf]
-            unauthorized+=compare_render_bytes_outside_rect(pa.samples,pb.samples,pa.width,pa.height,tuple(r))
+            rect = tuple(int(v*scale) for v in rect_pdf)
+            count = compare_render_bytes_outside_rect(pa.samples, pb.samples, pa.width, pa.height, rect)
+        if count:
+            outside[str(ix + 1)] = count
+            unauthorized += count
+    text_equal = not text_pages
     status="PASS" if unauthorized==0 and text_equal and changed_pages==[pnum] else "FAIL"
     return {"status":status,"total_pages":len(before),"changed_pages":changed_pages,
+            "text_changed_pages":text_pages, "outside_pixels_by_page":outside,
             "unchanged_pages":len(before)-len(changed_pages),
             "unauthorized_pixel_changes":unauthorized,"all_extracted_text_unchanged":text_equal,
             "allowed_change_page":pnum,"allowed_change_rect_pdf":rect_pdf,
@@ -196,8 +204,10 @@ def audit_pdf_pair(before_pdf:str,after_pdf:str,review:dict[str,Any])->dict[str,
             outputs[tag]=evaluate_anchors(m)
             outputs[tag]["detected_object_endpoints_px"]=[left,right]
         page_text = after[pnum-1].get_text()
+        missing = [phrase for phrase in caption if phrase not in page_text]
         outputs["page_text_contract"]={
-            "status":"PASS" if all(x in page_text for x in caption) else "FAIL",
+            "missing_phrases":missing,
+            "status":"PASS" if not missing else "FAIL",
             "required_phrases":caption,
         }
         outputs["preservation"]=preservation

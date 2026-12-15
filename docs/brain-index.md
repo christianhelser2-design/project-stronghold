@@ -4,7 +4,7 @@ Updated 2026-12-15 America/Detroit. Recheck branch, tool presence and live PR st
 
 ## Current facts
 
-- [Visual QA](visual-accuracy.md) requires caption evidence and fixed targets.
+- [Visual QA](visual-accuracy.md) reports page edits and correction steps.
   Check CI and review before merge. Both profiles remain disabled.
 - [Scoped corrections](working-guide.md#scoped-correction-and-success-checks)
   separate decisions, inferred preferences and temporary conditions; preserve

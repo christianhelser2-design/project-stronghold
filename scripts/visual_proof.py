@@ -65,11 +65,11 @@ def report_outcome(before: dict, after: dict, preservation: dict) -> str:
 
 def audit_outcome(results: dict[str, Any]) -> str:
     """Use structured verdicts only; never guess from rendered text or case names."""
-    preservation = dict(results.get('preservation', {'status': 'NOT CHECKED'}))
-    contract = results.get('page_text_contract', {'status': 'PASS'})
-    if contract.get('status') != 'PASS' or results.get('overall', 'PASS') != 'PASS':
-        preservation['status'] = 'FAIL'
-    return report_outcome(results['before'], results['after'], preservation)
+    contract = results.get('page_text_contract')
+    if (not isinstance(contract, dict) or contract.get('status') != 'PASS'
+            or results.get('overall') != 'PASS'):
+        return 'BLOCKED'
+    return report_outcome(results['before'], results['after'], results.get('preservation', {}))
 
 
 def render_schematic(case: dict[str, Any], name: str) -> str:

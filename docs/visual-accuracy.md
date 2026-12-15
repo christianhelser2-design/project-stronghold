@@ -34,6 +34,11 @@ Keep `review-anchors.local.json`, original/corrected PDFs, and the real audit ou
 
 > **Key limitation:** pixels on a generated photoreal illustration can be consistent with ruler marks but cannot prove a real object will physically measure four inches, or that a generated ruler is truly calibrated. Print at 100%, use a real ruler for the student's actual cut, and seek a genuine physical test before claiming classroom readiness.
 
+Set `required_page_text` to a nonempty list of exact phrases from the step,
+such as `["Cut to 4 inches"]`. Missing or blank entries stop the audit.
+Inspect the phrase in context during review. An automated substring match
+cannot establish that a caption describes the correct picture.
+
 ## Acceptance criteria and release boundary
 
 - Failure is detected in an intentionally incorrect **synthetic** case; the corrected synthetic case passes using the same expected dimension and tolerance.

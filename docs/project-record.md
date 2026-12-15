@@ -861,3 +861,18 @@ the intake gate; Skillland's structural grades would not replace it.
 Read the exact diff and hosted full-suite result after the new revision. Preserve
 the accepted two teaching prompts and existing disabled profiles. Do not add
 private artifacts, student details or real reviewer anchors to this public repo.
+
+## Visual QA regression review — 2026-12-15
+
+The starter validator rejected both new example JSON paths at 3ce7c02 before
+tests ran. The strict registration in d19d2da resolved that failure. The
+review branch passed hosted run 49189708606 before this follow-up.
+
+The validator now requires the proof script, tests and guide. Three regression
+tests reproduced missing verdicts, invalid caption inputs and changed targets
+or tolerances before repair. All 25 focused tests passed afterward. A temporary
+two-page fictional PDF trial reached human review for a 3-to-4-inch correction
+and blocked a missing phrase and an unrelated second-page edit separately.
+
+The QA coordinator checks hosted validation on the new commit. Merge awaits
+owner review. Physical print scale and classroom use remain unverified.

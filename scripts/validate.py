@@ -33,6 +33,7 @@ REQUIRED = {
     "examples/briefing.synthetic.json",
     "scripts/resource_review.py", "tests/test_resource_review.py",
     "examples/resource-review.synthetic.json",
+    "scripts/visual_proof.py", "tests/test_visual_proof.py", "docs/visual-proof.md",
     "scripts/visual_accuracy.py", "tests/test_visual_accuracy.py",
     "docs/visual-accuracy.md", "examples/visual_accuracy.synthetic.json",
     "examples/visual_accuracy.sample-output.json",

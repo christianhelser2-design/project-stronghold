@@ -11,7 +11,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 from visual_proof import build_report, render_schematic, report_outcome, main
-from visual_accuracy import evaluate_anchors
+from visual_accuracy import evaluate_anchors, review_fixture, audit_pdf_pair
 
 
 GOOD = {
@@ -28,6 +28,27 @@ GOOD = {
 
 
 class ProofTests(unittest.TestCase):
+    def test_missing_verdicts_block_otherwise_complete_report(self):
+        results = dict(review_fixture(GOOD), preservation={'status': 'PASS'},
+                       page_text_contract={'status': 'PASS', 'required_phrases': ['4 in']},
+                       overall='PASS')
+        self.assertIn('READY FOR HUMAN REVIEW', build_report(GOOD, results))
+        for key in ('overall', 'page_text_contract', 'preservation'):
+            with self.subTest(key=key):
+                incomplete = results.copy()
+                del incomplete[key]
+                self.assertIn('BLOCKED', build_report(GOOD, incomplete))
+
+    def test_empty_caption_rejected_before_opening_pdf(self):
+        for value in (None, [], ['  '], '4 in', [False], ['4 in', '']):
+            with self.subTest(value=value), self.assertRaisesRegex(ValueError, 'required_page_text'):
+                audit_pdf_pair('unused', 'unused', {'required_page_text': value} if value is not None else {})
+
+    def test_correction_cannot_move_target_or_increase_tolerance(self):
+        for field, value in [('expected_inches', 4.1), ('tolerance_inches', 1)]:
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                review_fixture({**GOOD, 'after': {**GOOD['after'], field: value}})
+
     def test_bad_before_and_correct_after_are_review_ready_only(self):
         b=evaluate_anchors(GOOD['before']);a=evaluate_anchors(GOOD['after'])
         self.assertEqual(report_outcome(b,a,{'status':'PASS'}),'READY FOR HUMAN REVIEW')

@@ -60,6 +60,9 @@ def evaluate_anchors(case: dict[str, Any]) -> dict[str, Any]:
 
 
 def review_fixture(data: dict[str, Any]) -> dict[str, Any]:
+    for field in ("expected_inches", "tolerance_inches"):
+        if data["before"][field] != data["after"][field]:
+            raise ValueError(f"{field} must match before and after")
     return {
         "case": data.get("case", "synthetic case"),
         "before": evaluate_anchors(data["before"]),
@@ -169,6 +172,10 @@ def _pdf_preservation(before: Any, after: Any, pnum: int, rect_pdf: list[float],
 
 
 def audit_pdf_pair(before_pdf:str,after_pdf:str,review:dict[str,Any])->dict[str,Any]:
+    caption = review.get("required_page_text")
+    if (not isinstance(caption, list) or not caption
+            or any(not isinstance(item, str) or not item.strip() for item in caption)):
+        raise ValueError("required_page_text must contain a list of nonblank phrases")
     import fitz
     with fitz.open(before_pdf) as before,fitz.open(after_pdf) as after:
         pnum=int(review["page"])
@@ -188,9 +195,9 @@ def audit_pdf_pair(before_pdf:str,after_pdf:str,review:dict[str,Any])->dict[str,
             }
             outputs[tag]=evaluate_anchors(m)
             outputs[tag]["detected_object_endpoints_px"]=[left,right]
-        caption=review.get("required_page_text",[])
+        page_text = after[pnum-1].get_text()
         outputs["page_text_contract"]={
-            "status":"PASS" if all(x in after[pnum-1].get_text() for x in caption) else "FAIL",
+            "status":"PASS" if all(x in page_text for x in caption) else "FAIL",
             "required_phrases":caption,
         }
         outputs["preservation"]=preservation

@@ -11,9 +11,11 @@ import tomllib
 if __package__:
     from .briefing import validate_snapshot
     from .resource_review import validate_record
+    from .visual_accuracy import review_fixture
 else:
     from briefing import validate_snapshot
     from resource_review import validate_record
+    from visual_accuracy import review_fixture
 
 REQUIRED = {
     "README.md", "AGENTS.md", ".gitignore", "docs/privacy.md",
@@ -31,6 +33,10 @@ REQUIRED = {
     "examples/briefing.synthetic.json",
     "scripts/resource_review.py", "tests/test_resource_review.py",
     "examples/resource-review.synthetic.json",
+    "scripts/visual_proof.py", "tests/test_visual_proof.py", "docs/visual-proof.md",
+    "scripts/visual_accuracy.py", "tests/test_visual_accuracy.py",
+    "docs/visual-accuracy.md", "examples/visual_accuracy.synthetic.json",
+    "examples/visual_accuracy.sample-output.json",
 }
 PRIVATE_PARTS = {"private", "data", "exports", "uploads", "local", ".venv", "node_modules",
                  ".swarm", ".claude-flow"}
@@ -136,6 +142,54 @@ def check_contract(name, data, names):
             return ["invalid briefing snapshot contract"]
         if data["synthetic"] is not True:
             return ["briefing example must remain synthetic"]
+        return []
+    if name == "examples/visual_accuracy.synthetic.json":
+        keys = {"case", "before", "after"}
+        fields = {"ruler_zero_px", "ruler_one_px", "object_left_px",
+                  "object_right_px", "expected_inches", "tolerance_inches",
+                  "reviewer_verified_ruler_marks"}
+        try:
+            if (not isinstance(data, dict) or set(data) != keys
+                    or not nonempty(data["case"])
+                    or not data["case"].startswith("fictional")):
+                return ["invalid visual accuracy synthetic contract"]
+            for label in ("before", "after"):
+                spec = data[label]
+                if not isinstance(spec, dict) or set(spec) != fields:
+                    return ["invalid visual accuracy synthetic contract"]
+                if spec["reviewer_verified_ruler_marks"] is not True:
+                    return ["invalid visual accuracy synthetic contract"]
+                if any(type(spec[k]) not in (int, float) for k in fields -
+                       {"reviewer_verified_ruler_marks"}):
+                    return ["invalid visual accuracy synthetic contract"]
+            checked = review_fixture(data)
+            if (checked["before"]["status"] != "FAIL"
+                    or checked["after"]["status"] != "PASS"):
+                return ["invalid visual accuracy synthetic contract"]
+        except (ValueError, KeyError, TypeError, OverflowError):
+            return ["invalid visual accuracy synthetic contract"]
+        return []
+    if name == "examples/visual_accuracy.sample-output.json":
+        keys = {"case", "before", "after"}
+        result_fields = {"status", "expected_inches", "measured_inches",
+                         "ruler_pixels_per_inch", "zero_offset_inches",
+                         "tolerance_inches", "reasons", "limit"}
+        if (not isinstance(data, dict) or set(data) != keys
+                or not nonempty(data["case"])
+                or not data["case"].startswith("fictional")
+                or any(not isinstance(data[k], dict)
+                       or set(data[k]) != result_fields
+                       for k in ("before", "after"))):
+            return ["invalid visual accuracy sample output"]
+        a, b = data["before"], data["after"]
+        if (a["status"] != "FAIL" or b["status"] != "PASS"
+                or a["expected_inches"] != 4 or b["expected_inches"] != 4
+                or a["measured_inches"] != 3 or b["measured_inches"] != 4
+                or a["tolerance_inches"] != 0.2
+                or b["tolerance_inches"] != 0.2
+                or a["reasons"] != ["measurement_mismatch"]
+                or b["reasons"] != []):
+            return ["invalid visual accuracy sample output"]
         return []
     errors = []
     kind = ("config" if name == "config/stronghold.example.json" else

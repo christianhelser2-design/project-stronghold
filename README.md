@@ -85,6 +85,19 @@ GitHub Actions runs the same commands on pushes and pull requests. A green check
 is evidence about these checks only; it is not a privacy guarantee or a classroom
 trial. Review the diff **before** pushing: a public CI failure is already public.
 
+## Visual accuracy checks
+
+For a photo, ruler or size label that may not match the instructions, use the
+[visual accuracy gate](docs/visual-accuracy.md). A zero-dependency synthetic trial
+and scoped regression checks are included; optional real-PDF comparison is local
+and requires separately installed PyMuPDF. Keep actual classroom PDFs and reviewer
+anchors outside this public repository.
+
+For an offline side-by-side **Visual Proof review sheet**, use
+[Visual Proof](docs/visual-proof.md). It adds photo crops, a synthetic diagram,
+measurement evidence and a US Letter print-check bar, while keeping physical
+scale and teacher approval separate. Private outputs never belong in this repo.
+
 ## Where things belong
 
 | Location | Purpose |

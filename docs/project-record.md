@@ -797,3 +797,92 @@ integration or operating classroom service.
 and retain observed outcomes in the existing record. Verify publication and hosted
 checks through their own receipts. Stop adding rules once the bounded acceptance
 checks pass; keep actual classroom and physical evidence separate.
+
+## Visual accuracy regression — 2026-12-13 America/Detroit
+
+**Scope:** a small reviewer-anchored ruler/photo consistency check and
+PDF-scope preservation test. No new agent, service, subscription or runtime was
+activated. Existing teaching prompts, disabled profiles and privacy rules remain.
+
+**Actual public synthetic sample:** invented ruler anchors yield FAIL when an
+illustrated 3-inch span contradicts a 4-inch written specification, and PASS when
+the corrected span matches 4 inches using the same 0.2-inch tolerance. All ten
+candidate unit tests passed locally under Python 3.13, and the sample JSON
+matched the recorded output. This is **synthetic test evidence**, not a measured
+change in classroom accuracy or teacher time.
+
+The optional private PDF-pair flow checks extracted text and exact rendered pixels
+outside the allowed edit; a green-object detector works only inside a
+reviewer-selected crop. A reviewer must verify ruler labels/anchors. Missing
+verification yields UNVERIFIED, not an automatic visual approval. Real teaching
+files, screenshots and anchor manifests remain outside the public checkout.
+
+**Release evidence:** GitHub's existing validator and full starter suite must run
+on the proposed pull request. Publication in a review branch is not a merged
+release; check the complete diff and CI before approving a merge. Physical cut
+measurements, print legibility and classroom outcomes remain unverified.
+
+**Owner and next action:** coordinator to inspect hosted checks and the PR diff;
+Chris to decide whether to merge after review. Run a real-ruler material sample
+separately before classroom batch cutting.
+
+## Offline Visual Proof adoption pilot — 2026-12-13 America/Detroit
+
+**Owner and scope:** the existing QA coordinator extends the visual-accuracy
+review path with one optional, local HTML comparison sheet. No new agent, memory
+store, account integration or scheduled worker is created.
+
+**Implementation:** `scripts/visual_proof.py` compares the existing verified ruler
+anchors and adds before/after visuals, measured lengths, PDF-preservation status,
+a printable one-inch CSS bar, and explicit human/physical review boundaries.
+Synthetic reports require only Python stdlib; a private PDF comparison needs
+locally supplied PyMuPDF. Reports contain embedded pictures and remain private.
+A refused or incomplete page-text check, nonpassing overall audit, unverified
+anchors or missing PDF-preservation result blocks review-ready status.
+
+**Executed local checks:** eleven new synthetic Visual Proof regressions plus the
+ten existing visual-accuracy checks passed (21/21 focused). Red/green test
+reproductions caught two fail-open status cases and the incorrect default print
+paper. The invented 3-inch/4-inch fixture produced FAIL/PASS measurements but
+a BLOCKED release status because no PDF preservation was checked. A separate
+local original/candidate PDF review (private files, not published here) reproduced
+one mismatch, a corrected match and 14 unchanged pages. Its rendered HTML
+proof sheet and US Letter export were visually inspected. It did not establish
+physical ruler calibration, printer scaling or a classroom outcome.
+
+**Candidate programs:** upstream Betterleaks, axe-core/Playwright and Skillland
+were reviewed for bounded follow-on experiments; none was installed, connected,
+executed on account data, granted network access, or represented as a working
+runtime in this update. Third-party security/permission intake and a synthetic
+red/green output are required before promotion. Existing SkillSpector remains
+the intake gate; Skillland's structural grades would not replace it.
+
+**Approval boundary:** this work is on the existing review PR only, not merged.
+Read the exact diff and hosted full-suite result after the new revision. Preserve
+the accepted two teaching prompts and existing disabled profiles. Do not add
+private artifacts, student details or real reviewer anchors to this public repo.
+
+## Visual QA regression review — 2026-12-15
+
+The starter validator rejected both new example JSON paths at 3ce7c02 before
+tests ran. The strict registration in d19d2da resolved that failure. The
+review branch passed hosted run 49189708606 before this follow-up.
+
+The validator now requires the proof script, tests and guide. Three regression
+tests reproduced missing verdicts, invalid caption inputs and changed targets
+or tolerances before repair. All 25 focused tests passed afterward. A temporary
+two-page fictional PDF trial reached human review for a 3-to-4-inch correction
+and blocked a missing phrase and an unrelated second-page edit separately.
+
+The QA coordinator checks hosted validation on the new commit. Merge awaits
+owner review. Physical print scale and classroom use remain unverified.
+
+## Visual Proof correction guidance — 2026-12-15
+
+The QA coordinator added in-place comparison, page-specific correction advice,
+source overwrite protection and optional strict exit codes. Fixed page counts
+being mixed with pixel counts. All 28 focused tests passed. A temporary fictional
+two-page trial accepted a corrected strip for human review, counted exactly
+100 changed pixels on page two and blocked an additional half-inch shortfall.
+Browser preview was unavailable. Check mobile layout and interaction before
+rollout. Owner approval is still required for merge.

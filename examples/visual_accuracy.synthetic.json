@@ -1,0 +1,21 @@
+{
+  "case": "fictional classroom paper-tube model (no real classroom files)",
+  "before": {
+    "ruler_zero_px": 100,
+    "ruler_one_px": 180,
+    "object_left_px": 104,
+    "object_right_px": 344,
+    "expected_inches": 4,
+    "tolerance_inches": 0.2,
+    "reviewer_verified_ruler_marks": true
+  },
+  "after": {
+    "ruler_zero_px": 100,
+    "ruler_one_px": 160,
+    "object_left_px": 104,
+    "object_right_px": 344,
+    "expected_inches": 4,
+    "tolerance_inches": 0.2,
+    "reviewer_verified_ruler_marks": true
+  }
+}

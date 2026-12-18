@@ -1,11 +1,11 @@
 # Stronghold development memory
 
-Updated 2026-11-30 America/Detroit. Recheck branch, tool presence and live PR state.
+Updated 2026-12-15 America/Detroit. Recheck branch, tool presence and live PR state.
 
 ## Current facts
 
-- Stronghold is a Python/Markdown preparation starter. Both classroom profiles
-  remain disabled; assistant work uses explicit tasks.
+- [Visual QA](visual-accuracy.md) reports page edits and correction steps.
+  Check CI and review before merge. Both profiles remain disabled.
 - [Scoped corrections](working-guide.md#scoped-correction-and-success-checks)
   separate decisions, inferred preferences and temporary conditions; preserve
   accepted features and distinguish saved instructions from actual use.

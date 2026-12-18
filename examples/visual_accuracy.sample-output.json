@@ -1,0 +1,25 @@
+{
+  "case": "fictional classroom paper-tube model (no real classroom files)",
+  "before": {
+    "status": "FAIL",
+    "expected_inches": 4.0,
+    "measured_inches": 3.0,
+    "ruler_pixels_per_inch": 80.0,
+    "zero_offset_inches": 0.05,
+    "tolerance_inches": 0.2,
+    "reasons": [
+      "measurement_mismatch"
+    ],
+    "limit": "photo/ruler consistency only; physical calibration unverified"
+  },
+  "after": {
+    "status": "PASS",
+    "expected_inches": 4.0,
+    "measured_inches": 4.0,
+    "ruler_pixels_per_inch": 60.0,
+    "zero_offset_inches": 0.067,
+    "tolerance_inches": 0.2,
+    "reasons": [],
+    "limit": "photo/ruler consistency only; physical calibration unverified"
+  }
+}

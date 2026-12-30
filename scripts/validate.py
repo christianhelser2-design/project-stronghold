@@ -37,6 +37,8 @@ REQUIRED = {
     "scripts/visual_accuracy.py", "tests/test_visual_accuracy.py",
     "docs/visual-accuracy.md", "examples/visual_accuracy.synthetic.json",
     "examples/visual_accuracy.sample-output.json",
+    "scripts/security_audit.py", "tests/test_security_audit.py",
+    "scripts/security_http.py", "tests/test_security_http.py", "docs/security-audit.md",
 }
 PRIVATE_PARTS = {"private", "data", "exports", "uploads", "local", ".venv", "node_modules",
                  ".swarm", ".claude-flow"}

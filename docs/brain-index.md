@@ -1,24 +1,24 @@
 # Stronghold development memory
 
-Updated 2026-12-15 America/Detroit. Recheck branch, tool presence and live PR state.
+Updated 2026-12-30 UTC. Recheck branch, tool presence and live PR state.
 
 ## Current facts
 
+- [Security audit](security-audit.md) runs scoped assistant checks during source
+  and site work. CI stays offline; private reports stay outside source.
+  Missing evidence remains unverified; no scheduler is added.
 - [Visual QA](visual-accuracy.md) reports page edits and correction steps.
-  Check CI and review before merge. Both profiles remain disabled.
+  Check CI/review before merge. Both profiles remain disabled.
 - [Scoped corrections](working-guide.md#scoped-correction-and-success-checks)
   separate decisions, inferred preferences and temporary conditions; preserve
   accepted features and distinguish saved instructions from actual use.
 - [Resource review](working-guide.md#resource-review-before-release) adds six
   domains, revision/evidence fields and unknowns to existing prompts. Its checker
   validates records; it does not automate a site audit or approval.
-- The [briefing](briefing.md) formats checked evidence as Now / Next / Blocked /
-  Sources without account lookups or source writes.
-- Toolbox: 18 entries; Ruflo 3.80.9; Hermes inference unconfigured. Check
-  [dated evidence](adoption.md) and actual presence before use.
-- [SkillSpector intake](adoption.md#skillspector-intake--november-28-2026) uses
-  pinned v2.13.7 and strict static snapshot checks. Missing, failed, caveated or
-  flagged scans stop promotion. It is not a universal install hook or sandbox.
+- [Briefing](briefing.md) formats cited evidence as Now / Next / Blocked / Sources.
+- [Toolbox receipts](adoption.md) are dated: recheck actual presence before use.
+- [SkillSpector intake](adoption.md#skillspector-intake--november-28-2026) pins
+  v2.13.7. Missing, failed or caveated scans stop promotion; it is not a sandbox.
 - [Agent workflow](agent-workflow.md) routes five teacher requests through two
   prompts, with proportionate draft, resource, prompt and intake checks.
   The ECC skill and plugin remain inactive.

@@ -21,6 +21,12 @@
   the roles needed to finish it.
   Use `python3 scripts/toolbox.py status` for local tool presence; installed
   packages and role files are not proof a runtime or classroom workflow works.
+- For repository or hosted-site work, automatically follow
+  `docs/security-audit.md` at the start and before handoff. The assistant gathers
+  current scoped observations and runs the checks; do not ask the owner to run a
+  command or press a button. Preserve required-evidence blockers and keep private
+  target configuration and reports outside this public checkout. Ordinary lesson
+  drafting does not trigger site requests.
 - Before adding or updating a third-party skill, follow the SkillSpector intake
   in `docs/adoption.md`. Require a complete passing check of the exact candidate
   bytes and separate review of any plugin hooks, commands or tool servers.

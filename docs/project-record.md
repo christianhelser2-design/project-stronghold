@@ -886,3 +886,50 @@ two-page trial accepted a corrected strip for human review, counted exactly
 100 changed pixels on page two and blocked an additional half-inch shortfall.
 Browser preview was unavailable. Check mobile layout and interaction before
 rollout. Owner approval is still required for merge.
+
+## Automatic scoped security audit — 2026-12-30 UTC
+
+**Goal and scope:** the assistant runs security checks during authorized source
+and hosted-site work, rather than asking the owner to operate a separate tool.
+The existing public validator/CI stays offline. Target configuration and actual
+observations/reports remain outside this public checkout. No dependency, new
+dashboard, background schedule or active classroom profile was added.
+
+The standard-library formatter validates bounded version-1 private snapshots,
+exact source revisions, per-observation UTC times and fixed-schema observations.
+It preserves 20 unresolved catalog controls beside narrower automatic checks,
+required-evidence blockers and explicit collection limits. Private paths reject
+checkout containment, symlink components and overwrite; reports are created with
+mode 0600. Errors and summaries exclude raw input values. Existing resource-review
+checks and all six domains remain intact.
+
+The read-only HTTP observer requires explicit HTTPS origins and routes, verified
+TLS, exact-origin redirects, at most five requests and one mebibyte per response.
+A cancellable Linux/POSIX worker enforces a ten-second request deadline across
+connection setup, headers and body reads. Unsupported worker support fails
+closed; injected transports are synthetic test seams. The observer retains only
+sanitized statuses, count, reason code and time. It does not establish complete
+application authentication, database policy, password storage or overall safety.
+
+**Actual verification:** public validation, the staged-diff check and all 237
+repository tests passed. Of these, 55 new focused tests cover snapshots,
+provenance, scope/gating, private paths and permissions, output/error redaction,
+request limits, redirects, credentials, timeouts and body bounds. Fixtures and
+transports are wholly invented and make no live requests from CI.
+
+A first source review reproduced slow-response timeout, omitted observation
+provenance and intermediate worker-bootstrap error defects before repair.
+That review disclosed incidental peer-status exposure after its original
+findings. A separate clean-context final reviewer then inspected the resulting
+source/docs, independently passed all 55 focused tests and additional synthetic
+worker cancellation/reaping checks, and reported no material scoped findings.
+Final review SHA-256 values for the two modules respectively:
+`8688ba75fb97a5f445620f81c751f40fbf5d39ea1c43cc5b041df240a30a47bf` and
+`31ba257d74dbe8d668bd627d1a6ddd7a49a9c56fa4bba917889261b4db5b6f4f`.
+Actual private observations and publication receipts are not copied here.
+
+**Next action:** verify this review branch's hosted CI and complete the existing
+authorized release process. Subsequent assistant tasks load the automatic route,
+recheck affected targets and preserve unresolved evidence. A source review or
+successful report generation is not a comprehensive application approval or
+proof of an enforced production deployment gate.

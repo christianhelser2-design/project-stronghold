@@ -14,6 +14,7 @@ access added.
 | Ordinary lesson or room draft | Use the existing prompt and its readiness checks; retain assumptions and the next small teacher action. |
 | Producing or revising a shared resource | Add the [resource review contract](working-guide.md#resource-review-before-release) for the exact version and audience, with applicable manual checks. |
 | Consequential code or reusable prompt change | Define success/failure conditions, inspect actual output and diff, and use the bounded fresh-review handoff below. |
+| Repository or hosted-site change | Automatically run the [scoped security audit](security-audit.md), with private observations for affected sites and offline repository checks. |
 | Adding or updating a third-party skill | Use [SkillSpector intake](adoption.md#skillspector-intake--november-28-2026), review other plugin components and permissions separately, then compare usefulness on the same invented task. |
 
 These routes may combine when the requested work does. An ordinary planning

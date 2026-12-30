@@ -61,6 +61,11 @@ fetch accounts or update records. A snapshot is a dated handoff, not a live feed
 
 ## Run the checks
 
+For repository and hosted-site changes, the assistant follows the
+[automatic security audit](docs/security-audit.md). Existing CI checks public
+source; the assistant collects bounded private site observations during the
+authorized task and reports findings without a separate owner-run command.
+
 For changed teaching or web resources, follow the
 [resource review contract](docs/working-guide.md#resource-review-before-release).
 It extends the existing prompts and case record with six explicit review domains,

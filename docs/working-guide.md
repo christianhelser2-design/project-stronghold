@@ -302,6 +302,15 @@ district's deadline, approval, asset license or legal compliance.
 
 ## Make one change
 
+For repository and hosted-site changes, the assistant also follows the
+[automatic security audit](security-audit.md). Collect current evidence at the
+start, rerun affected checks before handoff, and bind deployment observations to
+the actual published version. Preserve the six-domain resource review above;
+security results contribute evidence to its privacy domain and do not approve
+the other five domains. Private reports and target configuration stay outside
+this public checkout. The existing offline CI continues to check public source;
+private site checks happen during authorized assistant work.
+
 ```bash
 git switch -c improve/one-small-change
 python3 scripts/validate.py
